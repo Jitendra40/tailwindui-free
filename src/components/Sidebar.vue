@@ -24,25 +24,12 @@ import {
 
 const { setOpenMobile, isMobile } = useSidebar()
 
-const componentFiles = import.meta.glob('@/components/**/*.vue')
-
-const getComponentCount = (path: string) => {
-  if (!path || path === '#') return 0
-  const folderName = path.substring(1).split('-').map(part => part.charAt(0).toUpperCase() + part.slice(1)).join('')
-  
-  const count = Object.keys(componentFiles).filter(file => {
-    return file.toLowerCase().includes(`/components/${folderName.toLowerCase()}/`)
-  }).length
-
-  return count || 0
-}
-
 const props = defineProps<SidebarProps>()
 const route = useRoute()
 
 const searchQuery = ref("")
 
-import { navigationData } from '@/lib/navigation'
+import { navigationData, getComponentCount } from '@/lib/navigation'
 import { componentMap } from '@/lib/componentMap'
 
 const data = {
@@ -183,7 +170,10 @@ const handleLinkClick = () => {
                     "
                   >
                     <RouterLink :to="childItem.url" class="flex items-center !justify-between w-full" @click="handleLinkClick">
-                      <span class="line-clamp-1 flex-1">{{ childItem.title }}</span>
+                      <span class="line-clamp-1 flex-1 flex items-center gap-1.5">
+                        {{ childItem.title }}
+                        <span v-if="childItem.title === 'Animated & 3D'" class="rounded-full bg-emerald-500/20 px-1.5 py-0.5 text-[9px] font-bold text-emerald-400 leading-none">NEW</span>
+                      </span>
                       <span v-if="getComponentCount(childItem.url) > 0" class="shrink-0 ml-2 text-xs font-mono font-medium bg-slate-800 text-slate-400 py-0.5 px-2 rounded-full group-hover:bg-slate-700 group-hover:text-slate-200 group-data-[active=true]:bg-indigo-500/20 group-data-[active=true]:text-indigo-200 transition-colors">
                         {{ getComponentCount(childItem.url) }}
                       </span>

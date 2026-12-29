@@ -32,10 +32,58 @@ import {
     Table2,
     Users,
     Settings,
+    Sparkles,
+    Lock,
+    LayoutDashboard,
+    Grid2x2,
 } from 'lucide-vue-next'
 
-export const navigationData = [
+export interface NavigationItem {
+    name: string
+    href: string
+    icon: any
+    color: string
+    bg: string
+    isNew?: boolean
+}
 
+export interface NavigationGroup {
+    title: string
+    items: NavigationItem[]
+}
+
+const componentFiles = import.meta.glob('@/components/**/*.vue')
+
+/** Returns the count of component variant files matching a category route path. */
+export function getComponentCount(path: string): number {
+    if (!path || path === '#') return 0
+    const folderName = path
+        .replace(/^\//, '')
+        .split('-')
+        .map(part => part.charAt(0).toUpperCase() + part.slice(1))
+        .join('')
+
+    return Object.keys(componentFiles).filter(file =>
+        file.toLowerCase().includes(`/components/${folderName.toLowerCase()}/`),
+    ).length
+}
+
+/** Finds a navigation item matching the given route path. */
+export function findNavigationItem(path: string): NavigationItem | undefined {
+    for (const group of navigationData) {
+        const match = group.items.find(item => item.href === path)
+        if (match) return match
+    }
+    return undefined
+}
+
+export const navigationData: NavigationGroup[] = [
+    {
+        title: "Modern & 3D",
+        items: [
+            { name: 'Animated & 3D', href: '/animated-3d', icon: Sparkles, color: 'text-violet-500', bg: 'bg-violet-50', isNew: true },
+        ]
+    },
     {
         title: "Forms",
         items: [
@@ -71,7 +119,6 @@ export const navigationData = [
             { name: 'Stats', href: '/stats', icon: BarChart3, color: 'text-violet-600', bg: 'bg-violet-50' },
             { name: 'Detail Lists', href: '/detail-lists', icon: Indent, color: 'text-cyan-500', bg: 'bg-cyan-50' },
             { name: 'Media', href: '/media', icon: Image, color: 'text-amber-500', bg: 'bg-amber-50' },
-            { name: 'Detail Lists', href: '/detail-lists', icon: Indent, color: 'text-cyan-500', bg: 'bg-cyan-50' },
             { name: 'Accordion', href: '/accordion', icon: List, color: 'text-blue-500', bg: 'bg-blue-50' },
             { name: 'Dividers', href: '/dividers', icon: SeparatorHorizontal, color: 'text-slate-500', bg: 'bg-slate-50' },
             { name: 'Progress Bars', href: '/progress-bars', icon: BarChart3, color: 'text-cyan-600', bg: 'bg-cyan-50' },
@@ -106,12 +153,14 @@ export const navigationData = [
             { name: 'Product Cards', href: '/product-cards', icon: Layout, color: 'text-indigo-500', bg: 'bg-indigo-50' },
             { name: 'Shopping Carts', href: '/shopping-carts', icon: Layout, color: 'text-indigo-500', bg: 'bg-indigo-50' },
             { name: 'Product Overviews', href: '/product-overviews', icon: Layout, color: 'text-indigo-500', bg: 'bg-indigo-50' },
-
+            { name: 'Category Previews', href: '/category-previews', icon: Grid2x2, color: 'text-indigo-500', bg: 'bg-indigo-50' },
         ]
     },
     {
-        title: "Pages",
+        title: "Pages & Layouts",
         items: [
+            { name: 'Auth', href: '/auth', icon: Lock, color: 'text-indigo-500', bg: 'bg-indigo-50' },
+            { name: 'Dashboards', href: '/dashboards', icon: LayoutDashboard, color: 'text-indigo-500', bg: 'bg-indigo-50' },
             { name: 'Pages', href: '/pages', icon: Layout, color: 'text-indigo-500', bg: 'bg-indigo-50' },
         ]
     }

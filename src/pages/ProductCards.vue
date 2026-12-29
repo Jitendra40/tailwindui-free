@@ -28,8 +28,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Product Cards</h1>
-      <p class="text-gray-500">Various layouts for products in a grid or list.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Product Cards</h1>
+      <p class="text-muted-foreground">Various layouts for products in a grid or list.</p>
     </div>
 
     <div class="grid grid-cols-1 gap-10 ">

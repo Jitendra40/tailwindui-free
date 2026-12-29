@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Range Input</h1>
-      <p class="text-gray-500">Sliders for selecting a value from a range.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Range Input</h1>
+      <p class="text-muted-foreground">Sliders for selecting a value from a range.</p>
     </div>
 
     <div class="grid gap-10">

@@ -7,8 +7,11 @@ export const description = "A sidebar with collapsible sections."
 import AppSidebar from "@/components/Sidebar.vue"
 import RightSidebar from "@/components/RightSidebar.vue"
 import { computed, watch } from "vue"
-import { Star } from "lucide-vue-next"
+import { Briefcase, Heart, Moon, Sparkles, Star, Sun } from "lucide-vue-next"
 import { useTOC } from '@/composables/useTOC'
+import { useAppTheme } from '@/composables/useTheme'
+import { findNavigationItem } from '@/lib/navigation'
+import { siteConfig } from '@/lib/siteConfig'
 import { useRoute } from "vue-router"
 import {
   Breadcrumb,
@@ -27,59 +30,32 @@ import {
 import { Button } from "@/components/ui/button"
 
 const route = useRoute()
-const titleMap: Record<string, string> = {
-  "/": "Home",
-  "/badges": "Badges",
-  "/accordion": "Accordion",
-  "/breadcrumbs": "Breadcrumbs",
-  "/buttons": "Buttons",
-  "/checkboxes": "Checkboxes",
-  "/detail-lists": "Detail Lists",
-  "/dividers": "Dividers",
-  "/dropdowns": "Dropdowns",
-  "/empty-states": "Empty States",
-  "/file-uploaders": "File Uploaders",
-  "/filters": "Filters",
-  "/inputs": "Inputs",
-  "/media": "Media",
-  "/pagination": "Pagination",
-  "/progress-bars": "Progress Bars",
-  "/radio-groups": "Radio Groups",
-  "/range-input": "Range Input",
-  "/selects": "Selects",
-  "/skip-link": "Skip Link",
-  "/stats": "Stats",
-  "/steps": "Steps",
-  "/tables": "Tables",
-  "/textareas": "Textareas",
-  "/toggles": "Toggles",
-  "/menus": "Menus",
-  "/pages": "Pages",
-}
+const { isDark, toggleDark } = useAppTheme()
 
-const pageTitle = computed(() => route.meta?.title || titleMap[route.path] || "Page")
-
+const pageTitle = computed(() => {
+  if (route.path === '/') return 'Home'
+  if (typeof route.meta?.title === 'string' && route.meta.title) return route.meta.title
+  const navMatch = findNavigationItem(route.path)
+  if (navMatch) return navMatch.name
+  const slug = route.path.split('/').pop() || 'Page'
+  return slug
+    .split('-')
+    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ')
+})
 
 const { setItems } = useTOC()
 
 watch(() => route.path, () => {
   setItems([])
 })
-
-const releaseDate = new Date('2025-12-24')
-const today = new Date()
-const targetDate = new Date(releaseDate.getTime() + (30 * 24 * 60 * 60 * 1000))
-const diffTime = targetDate.getTime() - today.getTime()
-const daysLeft = Math.ceil(diffTime / (1000 * 60 * 60 * 24))
-const showBadge = daysLeft > 0
-
 </script>
 
 <template>
   <SidebarProvider>
     <AppSidebar />
-    <SidebarInset>
-      <header class="bg-background sticky top-0 z-50 flex h-16 shrink-0 items-center gap-2 border-b px-4">
+    <SidebarInset class="bg-background text-foreground">
+      <header class="bg-background/95 backdrop-blur sticky top-0 z-50 flex h-16 shrink-0 items-center gap-2 border-b border-border px-4">
         <SidebarTrigger class="-ml-1" />
         <Separator orientation="vertical" class="mr-2 h-4" />
         <Breadcrumb>
@@ -96,34 +72,71 @@ const showBadge = daysLeft > 0
           </BreadcrumbList>
         </Breadcrumb>
         <div class="ml-auto flex items-center gap-2">
-            <RouterLink v-if="showBadge" to="/pages" class="hidden md:flex">
-             	<span class="relative inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-200 shadow-sm hover:bg-gray-50">
-		Pages
-		<span class="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-green-500 px-1.5 text-[8px] font-semibold text-white leading-none  block">NEW</span>
-	</span>
-            </RouterLink>
-                        <RouterLink v-if="showBadge" to="/empty-states" class="hidden md:flex">
-             	<span class="relative inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-200 shadow-sm hover:bg-gray-50">
-		Empty States
-		<span class="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-green-500 px-1.5 text-[8px] font-semibold text-white leading-none  block">NEW</span>
-	</span>
-            </RouterLink>
-       
-            <Button as="a" href="https://github.com/Jitendra40/tailwindui-free" target="_blank"  class="gap-2 group border-yellow-200/50 hover:border-yellow-400/60 hover:bg-black transition-all ">
-              <Star class="size-3 fill-yellow-400 text-yellow-500 animate-star" />
-              <span class="font-medium text-whitegroup-hover:text-gray-900">GitHub</span>
-            </Button>
+          <RouterLink to="/animated-3d" class="hidden lg:flex">
+            <span class="inline-flex items-center gap-1.5 rounded-lg bg-card px-3 py-1.5 text-xs font-semibold text-foreground ring-1 ring-border shadow-xs hover:bg-muted transition-colors">
+              <Sparkles class="h-3.5 w-3.5 text-violet-500" />
+              <span>Animated &amp; 3D</span>
+              <span class="inline-flex items-center justify-center rounded-full bg-emerald-500 px-1.5 py-0.5 text-[9px] font-bold text-white leading-none">NEW</span>
+            </span>
+          </RouterLink>
+
+          <a
+            :href="siteConfig.hireMeUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium text-foreground shadow-xs hover:bg-muted transition-colors">
+            <Briefcase class="h-3.5 w-3.5 text-indigo-500" />
+            <span>Hire Me</span>
+          </a>
+
+          <a
+            :href="siteConfig.sponsorsUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden md:inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium text-foreground shadow-xs hover:bg-muted transition-colors">
+            <Heart class="h-3.5 w-3.5 text-rose-500" />
+            <span>Sponsor</span>
+          </a>
+
+          <button
+            type="button"
+            @click="toggleDark()"
+            :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
+            :title="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
+            class="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border border-border bg-card text-muted-foreground hover:bg-muted hover:text-foreground transition-colors">
+            <Sun v-if="isDark" class="h-4 w-4 text-amber-400" />
+            <Moon v-else class="h-4 w-4" />
+          </button>
+
+          <Button as="a" :href="siteConfig.repoUrl" target="_blank" rel="noopener noreferrer" size="sm" class="gap-2 group">
+            <Star class="size-3.5 fill-yellow-400 text-yellow-500 animate-star" />
+            <span class="font-medium">GitHub</span>
+          </Button>
         </div>
       </header>
+
       <div class="flex flex-1 flex-col gap-4 p-4">
-        <main class="flex w-full max-w-[1600px] mx-auto items-start gap-4">
+        <main class="flex w-full max-w-[1600px] mx-auto items-start gap-4 flex-1">
           <section class="w-full min-w-0 md:p-6">
-            <article class="bg-white">
+            <article class="bg-background text-foreground">
               <slot />
             </article>
           </section>
           <RightSidebar />
         </main>
+
+        <footer class="mt-8 border-t border-border pt-6 pb-4 text-xs text-muted-foreground max-w-[1600px] w-full mx-auto flex flex-wrap items-center justify-between gap-4 px-2 md:px-6">
+          <p>
+            Open-source MIT UI components built by
+            <a :href="siteConfig.hireMeUrl" target="_blank" rel="noopener noreferrer" class="font-medium text-foreground hover:underline">{{ siteConfig.authorName }}</a>.
+            Free for personal &amp; commercial projects.
+          </p>
+          <div class="flex flex-wrap items-center gap-4">
+            <a :href="siteConfig.hireMeUrl" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">Available for Vue / Tailwind Work</a>
+            <a :href="siteConfig.sponsorsUrl" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">GitHub Sponsors</a>
+            <a :href="siteConfig.repoUrl" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">GitHub Repo</a>
+          </div>
+        </footer>
       </div>
     </SidebarInset>
   </SidebarProvider>

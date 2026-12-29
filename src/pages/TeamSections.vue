@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Team Sections</h1>
-      <p class="text-gray-500">Profiles and rosters for your team.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Team Sections</h1>
+      <p class="text-muted-foreground">Profiles and rosters for your team.</p>
     </div>
 
     <div class="grid gap-10">

@@ -22,8 +22,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Feature Sections</h1>
-      <p class="text-gray-500">Showcase product features.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Feature Sections</h1>
+      <p class="text-muted-foreground">Showcase product features.</p>
     </div>
 
     <div class="grid gap-10">

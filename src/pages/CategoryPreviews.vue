@@ -16,8 +16,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Category Previews</h1>
-      <p class="text-gray-500">Collections grid.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Category Previews</h1>
+      <p class="text-muted-foreground">Collections grid.</p>
     </div>
 
     <div class="grid gap-10">

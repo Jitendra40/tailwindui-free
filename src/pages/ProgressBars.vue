@@ -32,7 +32,7 @@ onMounted(() => {
       <div id="simple" class="scroll-mt-24">
         <SimpleProgress />
       </div>
-      <div id="label" class="scroll-mt-24 p-4 border rounded-lg bg-white shadow-sm">
+      <div id="label" class="scroll-mt-24 p-4 border border-border rounded-lg bg-card shadow-sm">
         <LabelProgress />
       </div>
       <div id="striped" class="scroll-mt-24">

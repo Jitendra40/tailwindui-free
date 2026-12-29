@@ -10,10 +10,10 @@ import { RouterLink } from 'vue-router';
     <section>
       <div class="relative mb-6">
         <div class="absolute inset-0 flex items-center" aria-hidden="true">
-          <div class="w-full border-t border-gray-200"></div>
+          <div class="w-full border-t border-border"></div>
         </div>
         <div class="relative flex justify-start">
-          <span class="bg-white pr-3 text-base font-semibold leading-6 text-gray-900">Landing Pages</span>
+          <span class="bg-background pr-3 text-base font-semibold leading-6 text-foreground">Landing Pages</span>
         </div>
       </div>
       <div class="flex gap-4 flex-wrap">
@@ -29,10 +29,10 @@ import { RouterLink } from 'vue-router';
     <section>
       <div class="relative mb-6">
         <div class="absolute inset-0 flex items-center" aria-hidden="true">
-          <div class="w-full border-t border-gray-200"></div>
+          <div class="w-full border-t border-border"></div>
         </div>
         <div class="relative flex justify-start">
-          <span class="bg-white pr-3 text-base font-semibold leading-6 text-gray-900">About Us Pages</span>
+          <span class="bg-background pr-3 text-base font-semibold leading-6 text-foreground">About Us Pages</span>
         </div>
       </div>
       <div class="flex gap-4 flex-wrap">
@@ -48,10 +48,10 @@ import { RouterLink } from 'vue-router';
     <section>
       <div class="relative mb-6">
         <div class="absolute inset-0 flex items-center" aria-hidden="true">
-          <div class="w-full border-t border-gray-200"></div>
+          <div class="w-full border-t border-border"></div>
         </div>
         <div class="relative flex justify-start">
-          <span class="bg-white pr-3 text-base font-semibold leading-6 text-gray-900">Coming Soon Pages</span>
+          <span class="bg-background pr-3 text-base font-semibold leading-6 text-foreground">Coming Soon Pages</span>
         </div>
       </div>
       <div class="flex gap-4 flex-wrap">
@@ -67,10 +67,10 @@ import { RouterLink } from 'vue-router';
     <section>
       <div class="relative mb-6">
         <div class="absolute inset-0 flex items-center" aria-hidden="true">
-          <div class="w-full border-t border-gray-200"></div>
+          <div class="w-full border-t border-border"></div>
         </div>
         <div class="relative flex justify-start">
-          <span class="bg-white pr-3 text-base font-semibold leading-6 text-gray-900">Error Pages</span>
+          <span class="bg-background pr-3 text-base font-semibold leading-6 text-foreground">Error Pages</span>
         </div>
       </div>
       <div class="flex gap-4 flex-wrap">
@@ -86,10 +86,10 @@ import { RouterLink } from 'vue-router';
     <section>
       <div class="relative mb-6">
         <div class="absolute inset-0 flex items-center" aria-hidden="true">
-          <div class="w-full border-t border-gray-200"></div>
+          <div class="w-full border-t border-border"></div>
         </div>
         <div class="relative flex justify-start">
-          <span class="bg-white pr-3 text-base font-semibold leading-6 text-gray-900">Authentication</span>
+          <span class="bg-background pr-3 text-base font-semibold leading-6 text-foreground">Authentication</span>
         </div>
       </div>
       <div class="flex gap-4 flex-wrap">
@@ -103,10 +103,10 @@ import { RouterLink } from 'vue-router';
     <section>
       <div class="relative mb-6">
         <div class="absolute inset-0 flex items-center" aria-hidden="true">
-          <div class="w-full border-t border-gray-200"></div>
+          <div class="w-full border-t border-border"></div>
         </div>
         <div class="relative flex justify-start">
-          <span class="bg-white pr-3 text-base font-semibold leading-6 text-gray-900">Dashboards</span>
+          <span class="bg-background pr-3 text-base font-semibold leading-6 text-foreground">Dashboards</span>
         </div>
       </div>
       <div class="flex gap-4 flex-wrap">
@@ -125,26 +125,23 @@ import { RouterLink } from 'vue-router';
   cursor: pointer;
   align-items: center;
   justify-content: center;
-  border-radius: 0.5rem; /* rounded-lg */
+  border-radius: 0.5rem;
   border-width: 1px;
-  border-color: #e5e7eb; /* border-gray-200 */
-  background-color: white;
-  padding-left: 1.25rem; /* px-5 */
-  padding-right: 1.25rem;
-  padding-top: 0.625rem; /* py-2.5 */
-  padding-bottom: 0.625rem;
-  font-size: 0.875rem; /* text-sm */
-  font-weight: 600; /* font-semibold */
-  color: #374151; /* text-gray-700 */
+  border-color: var(--border);
+  background-color: var(--card);
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--foreground);
   transition-property: all;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
 
 .variant-link:hover {
-  background-color: #f9fafb; /* hover:bg-gray-50 */
-  color: #111827; /* hover:text-gray-900 */
-  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* hover:shadow */
+  background-color: var(--muted);
+  color: var(--foreground);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
 }
 
 .variant-link:active {

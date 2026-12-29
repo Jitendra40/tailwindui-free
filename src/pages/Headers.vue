@@ -26,8 +26,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Headers</h1>
-      <p class="text-gray-500">Navigation bars and page headers.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Headers</h1>
+      <p class="text-muted-foreground">Navigation bars and page headers.</p>
     </div>
 
     <div class="grid gap-10">

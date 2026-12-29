@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Selects</h1>
-      <p class="text-gray-500">Dropdown menus for selecting specific options.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Selects</h1>
+      <p class="text-muted-foreground">Dropdown menus for selecting specific options.</p>
     </div>
 
     <div class="grid gap-10">

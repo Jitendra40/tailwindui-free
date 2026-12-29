@@ -20,8 +20,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Modals</h1>
-      <p class="text-gray-500">Dialog windows that interrupt the workflow to focus on a distinct tasks.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Modals</h1>
+      <p class="text-muted-foreground">Dialog windows that interrupt the workflow to focus on a distinct tasks.</p>
     </div>
 
     <div class="space-y-8">

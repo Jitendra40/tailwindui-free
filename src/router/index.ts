@@ -1,6 +1,7 @@
 import { createWebHistory, createRouter } from 'vue-router'
 
 const Home = () => import('@/pages/Home.vue')
+const Animated3D = () => import('@/pages/Animated3D.vue')
 const Badges = () => import('@/pages/Badges.vue')
 const Accordion = () => import('@/pages/Accordion.vue')
 const Breadcrumbs = () => import('@/pages/Breadcrumbs.vue')
@@ -57,7 +58,19 @@ const routes = [
   {
     path: '/',
     component: Home,
-    meta: { layout: 'Default' }
+    meta: {
+      layout: 'Default',
+      description: 'Free open-source Tailwind CSS v4 components for HTML, Vue 3, and React JSX with Dark Mode and shadcn CLI registry.',
+    }
+  },
+  {
+    path: '/animated-3d',
+    component: Animated3D,
+    meta: {
+      layout: 'Default',
+      title: 'Animated & 3D',
+      description: 'Free Tailwind CSS v4 animated & 3D tilt UI components: perspective cards, bento grids, border beams, marquees, and glass docks.',
+    }
   },
   { path: '/empty-states', component: EmptyStates, meta: { layout: 'Default' } },
   { path: '/file-uploaders', component: FileUploaders, meta: { layout: 'Default' } },
@@ -159,6 +172,7 @@ export const router = createRouter({
 
 router.beforeEach((to, _from, next) => {
   const defaultTitle = 'Tailwind UI Components'
+  const baseUrl = 'https://tailui.in'
 
   // 1. Check for explicit meta title
   let title = to.meta.title as string
@@ -173,8 +187,37 @@ router.beforeEach((to, _from, next) => {
     }
   }
 
-  // 3. Set title
-  document.title = title ? `${title} | ${defaultTitle}` : defaultTitle
+  // 3. Set title & per-route SEO metadata
+  const fullTitle = title ? `${title} | ${defaultTitle}` : defaultTitle
+  document.title = fullTitle
+
+  const description =
+    (to.meta.description as string) ||
+    (title
+      ? `Free open-source Tailwind CSS v4 ${title} components for HTML, Vue 3, and React JSX. Copy-paste or install via shadcn CLI.`
+      : 'Free Open Source Tailwind CSS v4 Components. No config, no install, no setup. Copy and paste beautiful UI components for your next project.')
+
+  const metaDescription = document.querySelector('meta[name="description"]')
+  if (metaDescription) metaDescription.setAttribute('content', description)
+
+  const ogTitle = document.querySelector('meta[property="og:title"]')
+  if (ogTitle) ogTitle.setAttribute('content', fullTitle)
+
+  const ogDescription = document.querySelector('meta[property="og:description"]')
+  if (ogDescription) ogDescription.setAttribute('content', description)
+
+  const canonicalUrl = `${baseUrl}${to.path === '/' ? '/' : to.path}`
+  const ogUrl = document.querySelector('meta[property="og:url"]')
+  if (ogUrl) ogUrl.setAttribute('content', canonicalUrl)
+
+  let canonicalLink = document.querySelector('link[rel="canonical"]')
+  if (!canonicalLink) {
+    canonicalLink = document.createElement('link')
+    canonicalLink.setAttribute('rel', 'canonical')
+    document.head.appendChild(canonicalLink)
+  }
+  canonicalLink.setAttribute('href', canonicalUrl)
+
   next()
 })
 

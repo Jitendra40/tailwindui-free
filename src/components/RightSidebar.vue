@@ -57,16 +57,16 @@ const scrollToSection = (e: Event, id: string) => {
 </script>
 
 <template>
-  <aside v-if="items.length > 0" class="hidden xl:block w-64 shrink-0 border-l border-zinc-200 pl-6 sticky top-24 max-h-[calc(100vh-6rem)] overflow-y-auto">
-    <h3 class="font-semibold text-sm text-zinc-900 mb-4">On this page</h3>
+  <aside v-if="items.length > 0" class="hidden xl:block w-64 shrink-0 border-l border-border pl-6 sticky top-24 max-h-[calc(100vh-6rem)] overflow-y-auto">
+    <h3 class="font-semibold text-sm text-foreground mb-4">On this page</h3>
     <nav class="flex flex-col space-y-3">
       <a 
         v-for="item in items" 
         :key="item.id" 
         :href="`#${item.id}`"
         @click="scrollToSection($event, item.id)"
-        class="text-sm transition-colors duration-200 hover:text-indigo-600 block border-l-2 pl-3 -ml-px"
-        :class="activeId === item.id ? 'border-indigo-600 text-indigo-600 font-medium' : 'border-transparent text-zinc-500'"
+        class="text-sm transition-colors duration-200 hover:text-indigo-500 block border-l-2 pl-3 -ml-px"
+        :class="activeId === item.id ? 'border-indigo-500 text-indigo-500 font-medium' : 'border-transparent text-muted-foreground'"
       >
         {{ item.label }}
       </a>
