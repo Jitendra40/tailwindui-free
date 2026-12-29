@@ -114,7 +114,7 @@ const iframeSrcDoc = computed(() => {
                 function updateHeight() {
                     const app = document.getElementById('app-content');
                     if (app && window.frameElement) {
-                        const height = Math.max(app.scrollHeight + 80, 220);
+                        const height = Math.max(app.scrollHeight + 48, 220);
                         window.frameElement.style.height = height + 'px';
                     }
                 }
@@ -284,8 +284,8 @@ const iframeSrcDoc = computed(() => {
                 fullScreen ? 'flex-1 border-t border-b' : 'rounded-xl border overflow-hidden'
             ]">
             <div
-                class="w-full flex justify-center py-8 overflow-x-auto relative"
-                :class="[fullScreen ? 'h-full !p-0' : 'min-h-[300px]']">
+                class="w-full flex justify-center overflow-x-auto relative"
+                :class="[fullScreen ? 'h-full p-0' : activeViewport === 'full' ? 'p-0 min-h-[300px]' : 'py-8 min-h-[300px]']">
                 <div v-if="isLoading" class="absolute inset-0 z-10 flex items-center justify-center bg-background/50">
                     <div class="w-full max-w-lg p-4 space-y-4">
                         <div class="h-8 bg-muted rounded w-1/4 animate-pulse"></div>
@@ -298,11 +298,11 @@ const iframeSrcDoc = computed(() => {
                 </div>
                 <iframe
                     :srcdoc="iframeSrcDoc"
-                    class="transition-all duration-300 ease-in-out shadow-sm border-border"
+                    class="transition-all duration-300 ease-in-out border-border"
                     :class="[
                         previewDark ? 'bg-zinc-950' : 'bg-white',
                         { 'opacity-0': isLoading },
-                        fullScreen ? 'h-full rounded-none border-0' : 'rounded-lg border'
+                        fullScreen ? 'h-full rounded-none border-0' : activeViewport === 'full' ? 'rounded-none border-0' : 'rounded-lg border shadow-sm'
                     ]"
                     :style="[previewWidthStyle, !fullScreen && { minHeight: '300px' }]"
                     @load="isLoading = false"

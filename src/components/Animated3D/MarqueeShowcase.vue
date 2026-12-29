@@ -12,7 +12,7 @@ const htmlBlock = `
     <div class="relative overflow-hidden py-2 [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
       <div class="animate-tailui-marquee flex w-max gap-4 hover:[animation-play-state:paused]">
         <!-- Set 1 -->
-        <div class="w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5">
+        <div class="flex flex-col justify-between w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5">
           <p class="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">"Cleanest Tailwind v4 blocks without bloating our package.json."</p>
           <div class="mt-4 flex items-center gap-3">
             <div class="h-8 w-8 rounded-full bg-indigo-600 text-white text-xs font-bold flex items-center justify-center">AK</div>
@@ -23,7 +23,7 @@ const htmlBlock = `
           </div>
         </div>
 
-        <div class="w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5">
+        <div class="flex flex-col justify-between w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5">
           <p class="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">"Switching between HTML, Vue, and React JSX saved hours on our MVP."</p>
           <div class="mt-4 flex items-center gap-3">
             <div class="h-8 w-8 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center">SL</div>
@@ -34,7 +34,7 @@ const htmlBlock = `
           </div>
         </div>
 
-        <div class="w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5">
+        <div class="flex flex-col justify-between w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5">
           <p class="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">"The shadcn CLI registry lets us pull only the exact sections we need."</p>
           <div class="mt-4 flex items-center gap-3">
             <div class="h-8 w-8 rounded-full bg-violet-600 text-white text-xs font-bold flex items-center justify-center">MR</div>
@@ -46,7 +46,7 @@ const htmlBlock = `
         </div>
 
         <!-- Set 2 (duplicate for seamless loop) -->
-        <div class="w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5" aria-hidden="true">
+        <div class="flex flex-col justify-between w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5" aria-hidden="true">
           <p class="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">"Cleanest Tailwind v4 blocks without bloating our package.json."</p>
           <div class="mt-4 flex items-center gap-3">
             <div class="h-8 w-8 rounded-full bg-indigo-600 text-white text-xs font-bold flex items-center justify-center">AK</div>
@@ -57,7 +57,7 @@ const htmlBlock = `
           </div>
         </div>
 
-        <div class="w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5" aria-hidden="true">
+        <div class="flex flex-col justify-between w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5" aria-hidden="true">
           <p class="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">"Switching between HTML, Vue, and React JSX saved hours on our MVP."</p>
           <div class="mt-4 flex items-center gap-3">
             <div class="h-8 w-8 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center">SL</div>
@@ -68,7 +68,7 @@ const htmlBlock = `
           </div>
         </div>
 
-        <div class="w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5" aria-hidden="true">
+        <div class="flex flex-col justify-between w-72 shrink-0 rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50 dark:bg-zinc-900 p-5" aria-hidden="true">
           <p class="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">"The shadcn CLI registry lets us pull only the exact sections we need."</p>
           <div class="mt-4 flex items-center gap-3">
             <div class="h-8 w-8 rounded-full bg-violet-600 text-white text-xs font-bold flex items-center justify-center">MR</div>

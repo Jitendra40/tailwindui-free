@@ -31,7 +31,7 @@ const htmlBlock = `
 
   <!-- Shimmer & Tactile 3D Press Buttons -->
   <div class="flex flex-wrap items-center justify-center gap-4">
-    <button type="button" class="animate-tailui-shimmer cursor-pointer rounded-xl bg-[linear-gradient(110deg,#4f46e5,45%,#a5b4fc,55%,#4f46e5)] bg-[length:200%_100%] px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/25 transition-transform hover:scale-105 active:scale-95 motion-reduce:transform-none">
+    <button type="button" class="animate-tailui-shimmer cursor-pointer rounded-xl bg-[linear-gradient(110deg,var(--color-indigo-600),45%,var(--color-indigo-400),55%,var(--color-indigo-600))] bg-[length:200%_100%] px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/25 transition-transform hover:scale-105 active:scale-95 motion-reduce:transform-none">
       Shimmer Action
     </button>
 

@@ -61,18 +61,22 @@ const htmlBlock = `
       </div>
 
       <!-- Code Registry Tile -->
-      <div class="group relative overflow-hidden rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50/70 dark:bg-zinc-900/70 p-6 md:col-span-3 transition-all hover:border-indigo-400/60 dark:hover:border-indigo-500/50">
-        <h3 class="text-base font-semibold text-gray-900 dark:text-white">One-Command CLI Install</h3>
-        <p class="mt-1 text-sm text-gray-600 dark:text-zinc-400">Install Vue or React blocks directly into your repository.</p>
+      <div class="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50/70 dark:bg-zinc-900/70 p-6 md:col-span-3 transition-all hover:border-indigo-400/60 dark:hover:border-indigo-500/50">
+        <div>
+          <h3 class="text-base font-semibold text-gray-900 dark:text-white">One-Command CLI Install</h3>
+          <p class="mt-1 text-sm text-gray-600 dark:text-zinc-400">Install Vue or React blocks directly into your repository.</p>
+        </div>
         <div class="mt-4 rounded-xl border border-gray-200 dark:border-zinc-800 bg-zinc-950 px-4 py-3 font-mono text-xs text-zinc-200">
           <span class="text-indigo-400">$</span> npx shadcn-vue add tailui/bento
         </div>
       </div>
 
       <!-- Multi-framework Tile -->
-      <div class="group relative overflow-hidden rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50/70 dark:bg-zinc-900/70 p-6 md:col-span-3 transition-all hover:border-indigo-400/60 dark:hover:border-indigo-500/50">
-        <h3 class="text-base font-semibold text-gray-900 dark:text-white">Cross-Framework Output</h3>
-        <p class="mt-1 text-sm text-gray-600 dark:text-zinc-400">Switch seamlessly between clean HTML, Vue 3 SFC, and React TSX.</p>
+      <div class="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-gray-200 dark:border-zinc-800 bg-gray-50/70 dark:bg-zinc-900/70 p-6 md:col-span-3 transition-all hover:border-indigo-400/60 dark:hover:border-indigo-500/50">
+        <div>
+          <h3 class="text-base font-semibold text-gray-900 dark:text-white">Cross-Framework Output</h3>
+          <p class="mt-1 text-sm text-gray-600 dark:text-zinc-400">Switch seamlessly between clean HTML, Vue 3 SFC, and React TSX.</p>
+        </div>
         <div class="mt-4 flex flex-wrap gap-2">
           <span class="rounded-lg border border-gray-200 dark:border-zinc-700 bg-white dark:bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-gray-800 dark:text-zinc-200">HTML5</span>
           <span class="rounded-lg border border-emerald-200 dark:border-emerald-500/30 bg-emerald-50 dark:bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">Vue 3</span>
