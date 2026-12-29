@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">CTA Sections</h1>
-      <p class="text-gray-500">Call to action sections to drive conversions.</p>
+      <h1 class="text-2xl font-semibold text-foreground">CTA Sections</h1>
+      <p class="text-muted-foreground">Call to action sections to drive conversions.</p>
     </div>
 
     <div class="grid gap-10">

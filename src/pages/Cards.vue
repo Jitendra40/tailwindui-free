@@ -42,8 +42,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Cards</h1>
-      <p class="text-gray-500">Niche-specific card examples for real-world applications.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Cards</h1>
+      <p class="text-muted-foreground">Niche-specific card examples for real-world applications.</p>
     </div>
 
     <div class="space-y-8">

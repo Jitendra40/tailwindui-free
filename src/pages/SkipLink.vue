@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Skip Link</h1>
-      <p class="text-gray-500">Accessible navigation shortcuts for screen readers and keyboard users.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Skip Link</h1>
+      <p class="text-muted-foreground">Accessible navigation shortcuts for screen readers and keyboard users.</p>
       <p class="text-xs text-amber-600 font-medium mt-2">Note: Click inside the dashed boxes and press TAB to reveal the links.</p>
     </div>
 

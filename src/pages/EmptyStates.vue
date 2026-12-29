@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Empty States</h1>
-      <p class="text-gray-500">Placeholders for when data is missing or a search returns no results.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Empty States</h1>
+      <p class="text-muted-foreground">Placeholders for when data is missing or a search returns no results.</p>
     </div>
 
     <div class="grid gap-10">

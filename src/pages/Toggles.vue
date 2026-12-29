@@ -24,8 +24,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Toggles</h1>
-      <p class="text-gray-500">Binary choice switches that mimic physical toggles.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Toggles</h1>
+      <p class="text-muted-foreground">Binary choice switches that mimic physical toggles.</p>
     </div>
 
     <div class="grid gap-10">

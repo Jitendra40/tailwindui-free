@@ -20,8 +20,8 @@ onMounted(() => {
 <template>
   <div class="space-y-12">
     <div class="space-y-1">
-      <h1 class="text-2xl font-semibold text-gray-900">Authentication</h1>
-      <p class="text-gray-500">Login forms, registration pages, and authentication flows.</p>
+      <h1 class="text-2xl font-semibold text-foreground">Authentication</h1>
+      <p class="text-muted-foreground">Login forms, registration pages, and authentication flows.</p>
     </div>
 
     <div class="space-y-8">
