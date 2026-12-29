@@ -74,11 +74,9 @@ const totalVariants = computed(() =>
           </RouterLink>
           <a
             :href="siteConfig.hireMeUrl"
-            target="_blank"
-            rel="noopener noreferrer"
             class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white hover:bg-white/10 transition-colors">
             <Briefcase class="h-3.5 w-3.5 text-indigo-300" />
-            Hire {{ siteConfig.authorName }}
+            Hire Me
           </a>
           <a
             :href="siteConfig.sponsorsUrl"

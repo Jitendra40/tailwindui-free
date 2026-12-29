@@ -51,9 +51,7 @@ npm run dev
 
 ## Support & Hire Me
 
-Built and maintained by **Jitendra** ([github.com/Jitendra40](https://github.com/Jitendra40)).
-
-- **Available for Frontend / Vue / Tailwind CSS work:** [github.com/Jitendra40](https://github.com/Jitendra40)
+- **Available for Frontend / Vue / Tailwind CSS work:** [reelinvite08@gmail.com](mailto:reelinvite08@gmail.com)
 - **Sponsor this open-source project:** [github.com/sponsors/Jitendra40](https://github.com/sponsors/Jitendra40)
 
 ---

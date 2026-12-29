@@ -82,8 +82,6 @@ watch(() => route.path, () => {
 
           <a
             :href="siteConfig.hireMeUrl"
-            target="_blank"
-            rel="noopener noreferrer"
             class="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-xs font-medium text-foreground shadow-xs hover:bg-muted transition-colors">
             <Briefcase class="h-3.5 w-3.5 text-indigo-500" />
             <span>Hire Me</span>
@@ -127,12 +125,10 @@ watch(() => route.path, () => {
 
         <footer class="mt-8 border-t border-border pt-6 pb-4 text-xs text-muted-foreground max-w-[1600px] w-full mx-auto flex flex-wrap items-center justify-between gap-4 px-2 md:px-6">
           <p>
-            Open-source MIT UI components built by
-            <a :href="siteConfig.hireMeUrl" target="_blank" rel="noopener noreferrer" class="font-medium text-foreground hover:underline">{{ siteConfig.authorName }}</a>.
-            Free for personal &amp; commercial projects.
+            Open-source MIT UI components. Free for personal &amp; commercial projects.
           </p>
           <div class="flex flex-wrap items-center gap-4">
-            <a :href="siteConfig.hireMeUrl" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">Available for Vue / Tailwind Work</a>
+            <a :href="siteConfig.hireMeUrl" class="hover:text-foreground transition-colors">Hire Me ({{ siteConfig.contactEmail }})</a>
             <a :href="siteConfig.sponsorsUrl" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">GitHub Sponsors</a>
             <a :href="siteConfig.repoUrl" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">GitHub Repo</a>
           </div>
