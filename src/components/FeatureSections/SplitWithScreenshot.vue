@@ -9,7 +9,7 @@ const htmlBlock = `
         <div class="lg:max-w-lg">
           <h2 class="text-base font-semibold leading-7 text-indigo-600">Create faster</h2>
           <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A better workflow</p>
-          <p class="mt-6 text-lg leading-8 text-gray-600">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.</p>
+          <p class="mt-6 text-lg leading-8 text-gray-600">Go from commit to production in seconds with automated rollouts, built-in security, and continuous backups.</p>
           <dl class="mt-10 max-w-xl space-y-8 text-base leading-7 text-gray-600 lg:max-w-none">
             <div class="relative pl-9">
               <dt class="inline font-semibold text-gray-900">
@@ -18,7 +18,7 @@ const htmlBlock = `
                 </svg>
                 Push to deploy.
               </dt>
-              <dd class="inline">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.</dd>
+              <dd class="inline">Automated preview URLs and zero-downtime edge deployments on every pull request.</dd>
             </div>
             <div class="relative pl-9">
               <dt class="inline font-semibold text-gray-900">
@@ -27,7 +27,7 @@ const htmlBlock = `
                 </svg>
                 SSL certificates.
               </dt>
-              <dd class="inline">Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.</dd>
+              <dd class="inline">Instant HTTPS provisioning and strict HSTS headers managed automatically for every domain.</dd>
             </div>
             <div class="relative pl-9">
               <dt class="inline font-semibold text-gray-900">
@@ -37,7 +37,7 @@ const htmlBlock = `
                 </svg>
                 Database backups.
               </dt>
-              <dd class="inline">Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.</dd>
+              <dd class="inline">Encrypted point-in-time snapshots across regions with one-click restore verification.</dd>
             </div>
           </dl>
         </div>
@@ -50,7 +50,5 @@ const htmlBlock = `
 </script>
 
 <template>
-  <PreviewWrapper title="Split with Screenshot" description="Features list with app screenshot on side." :html-block="htmlBlock">
-  
-  </PreviewWrapper>
+  <PreviewWrapper title="Split with Screenshot" description="Features list with app screenshot on side." :html-block="htmlBlock" />
 </template>

@@ -1,7 +1,9 @@
 import { computed, ref, watch } from "vue"
 import {
 	ACCENT_PRESETS,
+	analyzePreviewColors,
 	buildAiPrompt,
+	buildCompactAiSpec,
 	formatCodeForFramework,
 	type AccentColorKey,
 	type CodeFramework,
@@ -34,13 +36,14 @@ export function usePreviewControls(
 	description = "",
 ) {
 	const { isDark: appDark } = useAppTheme()
+	const colorMeta = analyzePreviewColors(htmlBlock)
 
 	const showPreview = ref(true)
 	const showCode = ref(false)
-	const copiedState = ref<"code" | "cli" | "ai" | null>(null)
+	const copiedState = ref<"code" | "cli" | "ai" | "spec" | null>(null)
 	const activeViewport = ref<ViewportSize>(defaultViewport)
 	const activeFramework = ref<CodeFramework>("html")
-	const activeAccent = ref<AccentColorKey>("indigo")
+	const activeAccent = ref<AccentColorKey | null>(colorMeta.defaultAccent)
 	const previewDark = ref(appDark.value)
 
 	watch(appDark, (next) => {
@@ -68,7 +71,15 @@ export function usePreviewControls(
 		previewDark.value = !previewDark.value
 	}
 
-	const copyText = async (text: string, kind: "code" | "cli" | "ai") => {
+	const toggleAccent = (key: AccentColorKey) => {
+		if (colorMeta.defaultAccent === null && activeAccent.value === key) {
+			activeAccent.value = null
+			return
+		}
+		activeAccent.value = key
+	}
+
+	const copyText = async (text: string, kind: "code" | "cli" | "ai" | "spec") => {
 		try {
 			await navigator.clipboard.writeText(text)
 			copiedState.value = kind
@@ -82,6 +93,8 @@ export function usePreviewControls(
 
 	const copyMarkup = () => copyText(displayedCode.value, "code")
 	const copyAiPrompt = () => copyText(buildAiPrompt(title, description, htmlBlock), "ai")
+	const copyCompactSpec = (cliCommand = "") =>
+		copyText(buildCompactAiSpec(title, description, htmlBlock, cliCommand), "spec")
 
 	return {
 		showPreview,
@@ -91,15 +104,18 @@ export function usePreviewControls(
 		activeViewport,
 		activeFramework,
 		activeAccent,
+		defaultAccent: colorMeta.defaultAccent,
 		previewDark,
 		displayedCode,
 		previewWidthStyle,
 		setPreview,
 		setCode,
 		togglePreviewDark,
+		toggleAccent,
 		copyText,
 		copyMarkup,
 		copyAiPrompt,
+		copyCompactSpec,
 		htmlBlock,
 	}
 }

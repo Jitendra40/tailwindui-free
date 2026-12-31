@@ -5,7 +5,7 @@ const htmlBlock = `
 <div class="bg-white px-2 py-12 sm:py-32 lg:px-8 relative isolate">
   <div class="mx-auto max-w-2xl text-center">
     <h2 class="text-xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">Boost your productivity.<br>Start using our app today.</h2>
-    <p class="mx-auto mt-4 max-w-xl text-sm md:leading-7 text-slate-600 sm:text-lg sm:leading-8">Incididunt sint fugiat pariatur cupidatat consectetur sit cillum anim id veniam aliqua proident excepteur commodo do ea.</p>
+    <p class="mx-auto mt-4 max-w-xl text-sm md:leading-7 text-slate-600 sm:text-lg sm:leading-8">Give your engineering team reusable layouts, real-time analytics, and automated workflows from day one.</p>
     <div class="mt-6 flex md:flex-row flex-col items-center justify-center gap-6 sm:mt-10">
       <a href="javascript:void(0)" class="rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-600 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">Get started</a>
       <a href="javascript:void(0)" class="text-sm font-semibold leading-6 text-slate-900 group flex items-center gap-1">Learn more <span aria-hidden="true" class="group-hover:translate-x-1 transition-transform">→</span></a>

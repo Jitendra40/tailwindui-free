@@ -55,9 +55,9 @@ const htmlBlock = `
             <div class="absolute inset-y-0 right-1/2 -z-10 -mr-96 w-[200%] origin-top-right skew-x-[-30deg] bg-white shadow-xl shadow-indigo-600/10 ring-1 ring-indigo-50 sm:-mr-80 lg:-mr-96" aria-hidden="true"></div>
             <div class="mx-auto max-w-7xl px-6 py-32 sm:py-40 lg:px-8">
                 <div class="mx-auto max-w-2xl lg:mx-0 lg:grid lg:max-w-none lg:grid-cols-2 lg:gap-x-16 lg:gap-y-6 xl:grid-cols-1 xl:grid-rows-1 xl:gap-x-8">
-                    <h1 class="max-w-2xl text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl lg:col-span-2 xl:col-auto">We’re changing the way people connect.</h1>
+                    <h1 class="max-w-2xl text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl lg:col-span-2 xl:col-auto">We&rsquo;re changing the way teams collaborate.</h1>
                     <div class="mt-6 max-w-xl lg:mt-0 xl:col-end-1 xl:row-start-1">
-                        <p class="text-lg leading-8 text-gray-600">Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat fugiat aliqua. Sit amet velit consectetur velit via lorem.</p>
+                        <p class="text-lg leading-8 text-gray-600">Our distributed engineering and design teams partner with fast-growing companies to simplify cloud infrastructure, design systems, and real-time analytics.</p>
                     </div>
                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2850&q=80" alt="" class="mt-10 aspect-[6/5] w-full max-w-lg rounded-2xl object-cover sm:mt-16 lg:mt-0 lg:max-w-none xl:row-span-2 xl:row-end-2 xl:mt-36">
                 </div>
@@ -69,7 +69,7 @@ const htmlBlock = `
         <div class="mx-auto max-w-7xl px-6 lg:px-8 py-24 sm:py-32">
             <div class="mx-auto max-w-2xl lg:mx-0">
                 <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Our mission</h2>
-                <p class="mt-6 text-lg leading-8 text-gray-600">Aliquet nec orci mattis amet quisque ullamcorper neque, nibh sem. At arcu, sit dui mi, nibh dui, diam eget aliquam. Quisque id at vitae feugiat egestas ac. Diam nulla orci at in viverra scelerisque eget. Eleifend egestas fringilla sapien.</p>
+                <p class="mt-6 text-lg leading-8 text-gray-600">Give every product team the same reliable deployment tooling, accessibility standards, and performance observability enjoyed by the largest engineering organizations.</p>
             </div>
             <div class="mx-auto mt-10 max-w-2xl lg:mx-0 lg:max-w-none">
                 <div class="grid grid-cols-1 gap-x-8 gap-y-6 text-base font-semibold leading-7 text-gray-900 sm:grid-cols-2 md:flex lg:gap-x-10">
@@ -108,7 +108,7 @@ const htmlBlock = `
         <div class="mx-auto mt-32 max-w-7xl px-6 sm:mt-40 lg:px-8 mb-24">
             <div class="mx-auto max-w-2xl lg:mx-0">
                 <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Our team</h2>
-                <p class="mt-6 text-lg leading-8 text-gray-600">Sit facilis neque ab nulla vel. Suscipit eum quasi est. Seki odio nostrud voluptatem suscipit non.</p>
+                <p class="mt-6 text-lg leading-8 text-gray-600">Meet the engineers, product designers, and systems architects building the platform from offices across the globe.</p>
             </div>
             <ul role="list" class="mx-auto mt-20 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3">
                 <li>
@@ -172,7 +172,7 @@ const htmlBlock = `
                 </div>
             </div>
             <div class="mt-16 border-t border-white/10 pt-8 sm:mt-20 lg:mt-24">
-                <p class="text-xs leading-5 text-gray-400">&copy; 2025 TailwindUI Free, Inc. All rights reserved.</p>
+                <p class="text-xs leading-5 text-gray-400">&copy; 2026 TailUI, Inc. All rights reserved.</p>
             </div>
         </div>
     </footer>

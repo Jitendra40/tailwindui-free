@@ -36,7 +36,7 @@ const htmlBlock = `
       </div>
       <div class="flex items-center gap-2">
         <div class="flex-1 bg-gray-900 rounded-lg p-3 font-mono text-sm text-gray-300 truncate relative group cursor-pointer hover:bg-gray-800 transition-colors">
-          sk_test_...<span class="text-gray-600">â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢</span>
+          sk_test_...<span class="text-gray-600">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</span>
            <div class="absolute inset-0 flex items-center justify-end px-3 opacity-0 group-hover:opacity-100 transition-opacity">
             <span class="text-xs text-gray-400">Click to reveal</span>
           </div>
@@ -104,7 +104,7 @@ const htmlBlock = `
           </div>
           <div class="flex items-center gap-2">
             <div class="flex-1 bg-gray-900 rounded-lg p-3 font-mono text-sm text-gray-300 truncate relative group cursor-pointer hover:bg-gray-800 transition-colors">
-              sk_test_...<span class="text-gray-600">â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢</span>
+              sk_test_...<span class="text-gray-600">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</span>
                <div class="absolute inset-0 flex items-center justify-end px-3 opacity-0 group-hover:opacity-100 transition-opacity">
                 <span class="text-xs text-gray-400">Click to reveal</span>
               </div>

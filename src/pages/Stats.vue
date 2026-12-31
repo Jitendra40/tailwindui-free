@@ -3,6 +3,7 @@ import SimpleStats from "@/components/Stats/SimpleStats.vue"
 import DarkGridStats from "@/components/Stats/DarkGridStats.vue"
 import SplitImageStats from "@/components/Stats/SplitImageStats.vue"
 import IconStat from "@/components/Stats/IconStat.vue"
+import AICreditsUsageMeter from "@/components/Stats/AICreditsUsageMeter.vue"
 
 import { useTOC } from '@/composables/useTOC'
 import { onMounted } from 'vue'
@@ -11,6 +12,7 @@ const { setItems } = useTOC()
 
 onMounted(() => {
   setItems([
+    { id: 'ai-credits', label: 'AI Credits & Token Meter' },
     { id: 'simple', label: 'Simple Stats' },
     { id: 'icon', label: 'Stats with Action' },
     { id: 'dark-grid', label: 'Dark Grid' },
@@ -27,6 +29,9 @@ onMounted(() => {
     </div>
 
     <div class="space-y-8">
+      <div id="ai-credits" class="scroll-mt-24">
+        <AICreditsUsageMeter />
+      </div>
       <div id="simple" class="scroll-mt-24">
         <SimpleStats />
       </div>

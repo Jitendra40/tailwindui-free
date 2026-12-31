@@ -68,7 +68,7 @@ const htmlBlock = `
                 <div class="mx-auto max-w-7xl px-6 lg:px-8">
                     <div class="mx-auto max-w-2xl text-center">
                         <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">Deploy to the cloud with confidence</h1>
-                        <p class="mt-6 text-lg leading-8 text-gray-600">Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat fugiat aliqua.</p>
+                        <p class="mt-6 text-lg leading-8 text-gray-600">Build, preview, and scale modern web applications with automated CI pipelines, edge SSL, and live performance insights.</p>
                         <div class="mt-10 flex items-center justify-center gap-x-6">
                             <a href="#" class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Get started</a>
                             <a href="#" class="text-sm font-semibold leading-6 text-gray-900">Learn more <span aria-hidden="true">→</span></a>
@@ -122,7 +122,7 @@ const htmlBlock = `
             <div class="mx-auto max-w-2xl lg:text-center">
                 <h2 class="text-base font-semibold leading-7 text-indigo-600">Deploy faster</h2>
                 <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Everything you need to deploy your app</p>
-                <p class="mt-6 text-lg leading-8 text-gray-600">Quis tellus eget adipiscing convallis sit sit eget aliquet quis. Suspendisse eget egestas a elementum pulvinar et feugiat blandit at. In mi viverra elit nunc.</p>
+                <p class="mt-6 text-lg leading-8 text-gray-600">Monitor traffic spikes, automate security certificates, and ship reliable background workers from one unified control plane.</p>
             </div>
             <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
                 <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
@@ -134,7 +134,7 @@ const htmlBlock = `
                             Real-time analytics
                         </dt>
                         <dd class="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-600">
-                            <p class="flex-auto">Tincidunt justo eget ullamcorper massa. Fermentum blandit sed ipsum molestie maecenas eget. Sed tellus.</p>
+                            <p class="flex-auto">Track page latency, conversion events, and regional error rates in real time with zero external scripts.</p>
                             <p class="mt-6">
                                 <a href="#" class="text-sm font-semibold leading-6 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
                             </p>
@@ -148,7 +148,7 @@ const htmlBlock = `
                             SSL certificates
                         </dt>
                         <dd class="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-600">
-                            <p class="flex-auto">Nisi qui ac donec. Sollicitudin nullam diam. Sed tristique enim pellentesque ut turpis.</p>
+                            <p class="flex-auto">Automatic TLS provisioning and continuous certificate renewal for custom domains across every edge node.</p>
                             <p class="mt-6">
                                 <a href="#" class="text-sm font-semibold leading-6 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
                             </p>
@@ -162,7 +162,7 @@ const htmlBlock = `
                             Simple queues
                         </dt>
                         <dd class="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-600">
-                            <p class="flex-auto">Orci augue mauris malesuada proin libero sit est. Commodo interdum sed dignissim risus.</p>
+                            <p class="flex-auto">Offload emails, webhooks, and batch exports to durable queues with built-in retry backoff.</p>
                             <p class="mt-6">
                                 <a href="#" class="text-sm font-semibold leading-6 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
                             </p>
@@ -178,7 +178,7 @@ const htmlBlock = `
                 <div class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2">
                     <div class="max-w-xl lg:max-w-lg">
                         <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Subscribe to our newsletter.</h2>
-                        <p class="mt-4 text-lg leading-8 text-gray-300">Nostrud amet eu ullamco nisi aute in ad minim nostrud adipisicing velit quis. Duis tempor incididunt dolore.</p>
+                        <p class="mt-4 text-lg leading-8 text-gray-300">Get monthly engineering notes, UI architecture guides, and new Tailwind v4 release highlights.</p>
                         <div class="mt-6 flex max-w-md gap-x-4">
                             <label for="email-address" class="sr-only">Email address</label>
                             <input id="email-address" name="email" type="email" autocomplete="email" required class="min-w-0 flex-auto rounded-md border-0 bg-white/5 px-3.5 py-2 text-white shadow-sm ring-1 ring-inset ring-white/10 focus:ring-2 focus:ring-inset focus:ring-indigo-500 sm:text-sm sm:leading-6" placeholder="Enter your email">
@@ -193,7 +193,7 @@ const htmlBlock = `
                                 </svg>
                             </div>
                             <dt class="mt-4 font-semibold text-white">Weekly articles</dt>
-                            <dd class="mt-2 leading-7 text-gray-400">Non laboris consequat cupidatat proident officia ornare. Veniam ut duis tristique.</dd>
+                            <dd class="mt-2 leading-7 text-gray-400">Deep dives on frontend performance, component design, and practical cloud architecture.</dd>
                         </div>
                         <div class="flex flex-col items-start">
                             <div class="rounded-md bg-white/5 p-2 ring-1 ring-white/10">
@@ -202,7 +202,7 @@ const htmlBlock = `
                                 </svg>
                             </div>
                             <dt class="mt-4 font-semibold text-white">No spam</dt>
-                            <dd class="mt-2 leading-7 text-gray-400">Officia excepteur ullamco ut sint duis proident non adipisicing. Voluptate incididunt anim.</dd>
+                            <dd class="mt-2 leading-7 text-gray-400">Only curated product updates and technical write-ups—unsubscribe in one click anytime.</dd>
                         </div>
                     </dl>
                 </div>
@@ -219,7 +219,7 @@ const htmlBlock = `
         <h2 id="footer-heading" class="sr-only">Footer</h2>
         <div class="mx-auto max-w-7xl px-6 pb-8 pt-16 sm:pt-24 lg:px-8 lg:pt-32">
             <div class="border-t border-gray-900/10 pt-8">
-                <p class="text-xs leading-5 text-gray-500">&copy; 2025 TailwindUI Free, Inc. All rights reserved.</p>
+                <p class="text-xs leading-5 text-gray-500">&copy; 2026 TailUI, Inc. All rights reserved.</p>
             </div>
         </div>
     </footer>

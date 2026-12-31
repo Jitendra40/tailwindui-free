@@ -1,0 +1,442 @@
+# Tailwind UI Components (tailui.in)
+
+> Free open-source Tailwind CSS v4 component library for HTML, Vue 3, and React JSX.
+> Copy code, copy compact AI specs, or install directly via shadcn CLI.
+
+## Quick Links for AI Assistants
+- Registry Index (JSON): https://tailui.in/r/registry.json
+- Vue Component Schema: npx shadcn-vue@latest add https://tailui.in/r/<slug>.json
+- React Component Schema: npx shadcn@latest add https://tailui.in/r/react/<slug>.json
+- Sitemap: https://tailui.in/sitemap.xml
+- Repository: https://github.com/Jitendra40/tailwindui-free
+
+## Component Catalog
+
+### Accordion (6)
+- Compact Accordion (`accordion-compact-accordion`): Minimalist, dense accordion group perfect for settings sidebar or tool panels. | Vue: https://tailui.in/r/accordion-compact-accordion.json | React: https://tailui.in/r/react/accordion-compact-accordion.json
+- Card Shadow Accordion (`accordion-card-shadow-accordion`): Soft card accordion with rounded corners and shadow. | Vue: https://tailui.in/r/accordion-card-shadow-accordion.json | React: https://tailui.in/r/react/accordion-card-shadow-accordion.json
+- Chevron Rotate Accordion (`accordion-chevron-rotate-accordion`): Accordion with a rotating arrow icon, similar to Shadcn/Radix. | Vue: https://tailui.in/r/accordion-chevron-rotate-accordion.json | React: https://tailui.in/r/react/accordion-chevron-rotate-accordion.json
+- Filled / Highlight Accordion (`accordion-filled-highlight-accordion`): Accordion with active background highlight for open state. | Vue: https://tailui.in/r/accordion-filled-highlight-accordion.json | React: https://tailui.in/r/react/accordion-filled-highlight-accordion.json
+- Minimal Accordion (`accordion-minimal-accordion`): Clean borderless accordion with simple chevron icon. | Vue: https://tailui.in/r/accordion-minimal-accordion.json | React: https://tailui.in/r/react/accordion-minimal-accordion.json
+- Underline / FAQ Accordion (`accordion-underline-faq-accordion`): Accordion with separated sections using underline style. | Vue: https://tailui.in/r/accordion-underline-faq-accordion.json | React: https://tailui.in/r/react/accordion-underline-faq-accordion.json
+
+### AIChatUI (10)
+- AI Inline Code Diff & Patch (`aichatui-ai-inline-code-diff-patch`): Unified AI code patch preview with +/- syntax highlights and pure-CSS Accept/Reject controls. | Vue: https://tailui.in/r/aichatui-ai-inline-code-diff-patch.json | React: https://tailui.in/r/react/aichatui-ai-inline-code-diff-patch.json
+- AI Model & Mode Switcher Bar (`aichatui-ai-model-mode-switcher-bar`): Interactive 3-column model selector cards using pure CSS radio peer states and balanced grid heights. | Vue: https://tailui.in/r/aichatui-ai-model-mode-switcher-bar.json | React: https://tailui.in/r/react/aichatui-ai-model-mode-switcher-bar.json
+- Claude Multimodal Prompt Composer (`aichatui-claude-multimodal-prompt-composer`): Clean rounded Claude-style chat box with context pills and interactive thinking/search mode toggles. | Vue: https://tailui.in/r/aichatui-claude-multimodal-prompt-composer.json | React: https://tailui.in/r/react/aichatui-claude-multimodal-prompt-composer.json
+- Gemini Welcome & Starter Grid (`aichatui-gemini-welcome-starter-grid`): Minimalist Gemini-inspired welcome greeting with prompt starter cards and rounded pill composer. | Vue: https://tailui.in/r/aichatui-gemini-welcome-starter-grid.json | React: https://tailui.in/r/react/aichatui-gemini-welcome-starter-grid.json
+- Multi-Agent Execution Tree (`aichatui-multi-agent-execution-tree`): Orchestrator status card showing parallel subagents, live execution indicators, and collapsible tool call logs. | Vue: https://tailui.in/r/aichatui-multi-agent-execution-tree.json | React: https://tailui.in/r/react/aichatui-multi-agent-execution-tree.json
+- Slash Command & Context Composer (`aichatui-slash-command-context-composer`): Cursor/Copilot-inspired floating /command and @file autocomplete popover anchored to a prompt input. | Vue: https://tailui.in/r/aichatui-slash-command-context-composer.json | React: https://tailui.in/r/react/aichatui-slash-command-context-composer.json
+- 3D Spatial AI Assistant Panel (`aichatui-3d-spatial-ai-assistant-panel`): Elevated 3D perspective AI workspace card combining Gemini/Claude copilot steps with depth hover motion. | Vue: https://tailui.in/r/aichatui-3d-spatial-ai-assistant-panel.json | React: https://tailui.in/r/react/aichatui-3d-spatial-ai-assistant-panel.json
+- Extended Thinking & Artifact Response (`aichatui-extended-thinking-artifact-response`): AI assistant message card with collapsible reasoning trace, source badges, and code artifact card. | Vue: https://tailui.in/r/aichatui-extended-thinking-artifact-response.json | React: https://tailui.in/r/react/aichatui-extended-thinking-artifact-response.json
+- Tool Approval & Permission Card (`aichatui-tool-approval-permission-card`): Human-in-the-loop agent confirmation card with command preview, expandable diff, and decision toggles. | Vue: https://tailui.in/r/aichatui-tool-approval-permission-card.json | React: https://tailui.in/r/react/aichatui-tool-approval-permission-card.json
+- Voice & Live Mode Orb Dock (`aichatui-voice-live-mode-orb-dock`): Multimodal AI voice session card with pulsing ambient orb, waveform bars, mute toggle, and live captions. | Vue: https://tailui.in/r/aichatui-voice-live-mode-orb-dock.json | React: https://tailui.in/r/react/aichatui-voice-live-mode-orb-dock.json
+
+### Animated3D (12)
+- Before & After Split Comparison (`animated3d-before-after-split-comparison`): Zero-JS CSS resize-x split comparison slider to contrast legacy vs modern UI states. | Vue: https://tailui.in/r/animated3d-before-after-split-comparison.json | React: https://tailui.in/r/react/animated3d-before-after-split-comparison.json
+- Border Beam Spotlight Hero (`animated3d-border-beam-spotlight-hero`): Adaptive light and dark SaaS hero with animated conic border beam, grid mask, and shimmer CTA. | Vue: https://tailui.in/r/animated3d-border-beam-spotlight-hero.json | React: https://tailui.in/r/react/animated3d-border-beam-spotlight-hero.json
+- Dynamic Island Morphing Pill (`animated3d-dynamic-island-morphing-pill`): Tailwind CSS v4 UI component from tailui.in | Vue: https://tailui.in/r/animated3d-dynamic-island-morphing-pill.json | React: https://tailui.in/r/react/animated3d-dynamic-island-morphing-pill.json
+- 3D Gloss & Elevation Plan Cards (`animated3d-3d-gloss-elevation-plan-cards`): Equal-height 3D perspective pricing tiers with diagonal sheen overlay and tactile 3D CTA press buttons. | Vue: https://tailui.in/r/animated3d-3d-gloss-elevation-plan-cards.json | React: https://tailui.in/r/react/animated3d-3d-gloss-elevation-plan-cards.json
+- Glass Dock & Shimmer Buttons (`animated3d-glass-dock-shimmer-buttons`): Interactive floating glass dock navigation paired with shimmer and tactile 3D-press actions. | Vue: https://tailui.in/r/animated3d-glass-dock-shimmer-buttons.json | React: https://tailui.in/r/react/animated3d-glass-dock-shimmer-buttons.json
+- Isometric 3D Dashboard Slab (`animated3d-isometric-3d-dashboard-slab`): Tilted isometric 3D preview container with elevated Z-depth metrics that levels cleanly on hover. | Vue: https://tailui.in/r/animated3d-isometric-3d-dashboard-slab.json | React: https://tailui.in/r/react/animated3d-isometric-3d-dashboard-slab.json
+- Infinite Marquee Testimonials (`animated3d-infinite-marquee-testimonials`): Seamless dual-track marquee with gradient edge masks and pause-on-hover. | Vue: https://tailui.in/r/animated3d-infinite-marquee-testimonials.json | React: https://tailui.in/r/react/animated3d-infinite-marquee-testimonials.json
+- 3D Spatial Integration Hub (`animated3d-3d-spatial-integration-hub`): Symmetric 3D hover-tilt integration matrix linking AI coding workflows and frameworks. | Vue: https://tailui.in/r/animated3d-3d-spatial-integration-hub.json | React: https://tailui.in/r/react/animated3d-3d-spatial-integration-hub.json
+- 3D Perspective Tilt Cards (`animated3d-3d-perspective-tilt-cards`): Hoverable CSS 3D depth cards with equal height alignment, elevated inner layers, and reduced-motion support. | Vue: https://tailui.in/r/animated3d-3d-perspective-tilt-cards.json | React: https://tailui.in/r/react/animated3d-3d-perspective-tilt-cards.json
+- Scroll-Snap Horizontal Card Deck (`animated3d-scroll-snap-horizontal-card-deck`): Zero-JS responsive horizontal carousel using CSS snap-x snap-mandatory alignment. | Vue: https://tailui.in/r/animated3d-scroll-snap-horizontal-card-deck.json | React: https://tailui.in/r/react/animated3d-scroll-snap-horizontal-card-deck.json
+- Spotlight Bento Grid (`animated3d-spotlight-bento-grid`): Modern asymmetric SaaS bento layout with subtle hover elevation and spotlight glows. | Vue: https://tailui.in/r/animated3d-spotlight-bento-grid.json | React: https://tailui.in/r/react/animated3d-spotlight-bento-grid.json
+- 3D Stacked Layer Cards (`animated3d-3d-stacked-layer-cards`): Angled 3D perspective card deck with equal heights that fans flat and elevates smoothly on hover. | Vue: https://tailui.in/r/animated3d-3d-stacked-layer-cards.json | React: https://tailui.in/r/react/animated3d-3d-stacked-layer-cards.json
+
+### Announcements (5)
+- Bottom Fixed / Standard (`announcements-bottom-fixed-standard`): High contrast visual. | Vue: https://tailui.in/r/announcements-bottom-fixed-standard.json | React: https://tailui.in/r/react/announcements-bottom-fixed-standard.json
+- Floating Pill (`announcements-floating-pill`): Dark floating announcement. | Vue: https://tailui.in/r/announcements-floating-pill.json | React: https://tailui.in/r/react/announcements-floating-pill.json
+- Inline Badge (`announcements-inline-badge`): Announcement with a badge indicator. | Vue: https://tailui.in/r/announcements-inline-badge.json | React: https://tailui.in/r/react/announcements-inline-badge.json
+- Simple Color Banner (`announcements-simple-color-banner`): Pure color background. | Vue: https://tailui.in/r/announcements-simple-color-banner.json | React: https://tailui.in/r/react/announcements-simple-color-banner.json
+- Top Banner (`announcements-top-banner`): With background elements and dismiss action. | Vue: https://tailui.in/r/announcements-top-banner.json | React: https://tailui.in/r/react/announcements-top-banner.json
+
+### Auth (5)
+- 6-Digit OTP Verification (`auth-6-digit-otp-verification`): Responsive dark-mode 6-slot numeric OTP verification card with expiration status. | Vue: https://tailui.in/r/auth-6-digit-otp-verification.json | React: https://tailui.in/r/react/auth-6-digit-otp-verification.json
+- Passkey & Magic Link Sign In (`auth-passkey-magic-link-sign-in`): Passwordless WebAuthn passkey and biometric authentication card with magic-link email fallback. | Vue: https://tailui.in/r/auth-passkey-magic-link-sign-in.json | React: https://tailui.in/r/react/auth-passkey-magic-link-sign-in.json
+- Simple Login (`auth-simple-login`): A simple centered login form. | Vue: https://tailui.in/r/auth-simple-login.json | React: https://tailui.in/r/react/auth-simple-login.json
+- Split Screen Login (`auth-split-screen-login`): Login form with a large feature image on the side. | Vue: https://tailui.in/r/auth-split-screen-login.json | React: https://tailui.in/r/react/auth-split-screen-login.json
+- Two-Factor Verification (`auth-two-factor-verification`): Code entry screen for 2FA. | Vue: https://tailui.in/r/auth-two-factor-verification.json | React: https://tailui.in/r/react/auth-two-factor-verification.json
+
+### Badges (10)
+- Animated Filled Badges (`badges-animated-filled-badges`): Solid high-contrast badges with various animation states for emphasis, loading, and alerts. | Vue: https://tailui.in/r/badges-animated-filled-badges.json | React: https://tailui.in/r/react/badges-animated-filled-badges.json
+- Badge with icons (`badges-badge-with-icons`): Tailwind CSS v4 UI component from tailui.in | Vue: https://tailui.in/r/badges-badge-with-icons.json | React: https://tailui.in/r/react/badges-badge-with-icons.json
+- Status Badges (`badges-status-badges`): Rounded pill badges with dot indicators and refined borders. | Vue: https://tailui.in/r/badges-status-badges.json | React: https://tailui.in/r/react/badges-status-badges.json
+- Closable Badges & Tags (`badges-closable-badges-tags`): Interactive badges with dismiss buttons, suitable for active filters, multi-select values, or assigned users. | Vue: https://tailui.in/r/badges-closable-badges-tags.json | React: https://tailui.in/r/react/badges-closable-badges-tags.json
+- Glassmorphism Badges (`badges-glassmorphism-badges`): Modern translucent badges with background blur filters, perfect for dark mode or image overlays. | Vue: https://tailui.in/r/badges-glassmorphism-badges.json | React: https://tailui.in/r/react/badges-glassmorphism-badges.json
+- Common Lead Status Badges (`badges-common-lead-status-badges`): Tailwind CSS v4 UI component from tailui.in | Vue: https://tailui.in/r/badges-common-lead-status-badges.json | React: https://tailui.in/r/react/badges-common-lead-status-badges.json
+- Real Estate Lead Pipeline (`badges-real-estate-lead-pipeline`): Property sales journey from initial contact through site visits to closing. | Vue: https://tailui.in/r/badges-real-estate-lead-pipeline.json | React: https://tailui.in/r/react/badges-real-estate-lead-pipeline.json
+- B2B SaaS Lead Pipeline (`badges-b2b-saas-lead-pipeline`): Enterprise software sales cycle from discovery through trial to close. | Vue: https://tailui.in/r/badges-b2b-saas-lead-pipeline.json | React: https://tailui.in/r/react/badges-b2b-saas-lead-pipeline.json
+- Sales Pipeline Stages (`badges-sales-pipeline-stages`): Complete sales pipeline tracking from new lead through close. | Vue: https://tailui.in/r/badges-sales-pipeline-stages.json | React: https://tailui.in/r/react/badges-sales-pipeline-stages.json
+- Badges with Count Indicators (`badges-badges-with-count-indicators`): Notification badges with numerical counts and status indicators for UI feedback. | Vue: https://tailui.in/r/badges-badges-with-count-indicators.json | React: https://tailui.in/r/react/badges-badges-with-count-indicators.json
+
+### BlogSections (5)
+- Featured Post (`blogsections-featured-post`): Layout highlighting a single major post. | Vue: https://tailui.in/r/blogsections-featured-post.json | React: https://tailui.in/r/react/blogsections-featured-post.json
+- Dark Background (`blogsections-dark-background`): Blog section on dark background. | Vue: https://tailui.in/r/blogsections-dark-background.json | React: https://tailui.in/r/react/blogsections-dark-background.json
+- Single Column (`blogsections-single-column`): Centered stacked list. | Vue: https://tailui.in/r/blogsections-single-column.json | React: https://tailui.in/r/react/blogsections-single-column.json
+- Three Column with Images (`blogsections-three-column-with-images`): Boxed layout with feature images. | Vue: https://tailui.in/r/blogsections-three-column-with-images.json | React: https://tailui.in/r/react/blogsections-three-column-with-images.json
+- Three Column Simple (`blogsections-three-column-simple`): Text-based blog list. | Vue: https://tailui.in/r/blogsections-three-column-simple.json | React: https://tailui.in/r/react/blogsections-three-column-simple.json
+
+### Breadcrumbs (6)
+- Background Breadcrumb (`breadcrumbs-background-breadcrumb`): Breadcrumb with subtle background, home icon, and blue accent links. | Vue: https://tailui.in/r/breadcrumbs-background-breadcrumb.json | React: https://tailui.in/r/react/breadcrumbs-background-breadcrumb.json
+- Breadcrumbs (`breadcrumbs-breadcrumbs`): Modern breadcrumbs with chevron separators and interactive states. | Vue: https://tailui.in/r/breadcrumbs-breadcrumbs.json | React: https://tailui.in/r/react/breadcrumbs-breadcrumbs.json
+- Chevron Breadcrumb (`breadcrumbs-chevron-breadcrumb`): Breadcrumb navigation with chevron separators and hover states on clickable items. | Vue: https://tailui.in/r/breadcrumbs-chevron-breadcrumb.json | React: https://tailui.in/r/react/breadcrumbs-chevron-breadcrumb.json
+- Collapsed Breadcrumb (`breadcrumbs-collapsed-breadcrumb`): Breadcrumb with collapsed middle items using ellipsis button for long paths. | Vue: https://tailui.in/r/breadcrumbs-collapsed-breadcrumb.json | React: https://tailui.in/r/react/breadcrumbs-collapsed-breadcrumb.json
+- Icon Breadcrumb (`breadcrumbs-icon-breadcrumb`): Breadcrumb with contextual icons for each item and bottom border. | Vue: https://tailui.in/r/breadcrumbs-icon-breadcrumb.json | React: https://tailui.in/r/react/breadcrumbs-icon-breadcrumb.json
+- Pill Breadcrumb (`breadcrumbs-pill-breadcrumb`): Breadcrumb with pill-shaped items and highlighted current page. | Vue: https://tailui.in/r/breadcrumbs-pill-breadcrumb.json | React: https://tailui.in/r/react/breadcrumbs-pill-breadcrumb.json
+
+### Buttons (10)
+- Animated Buttons (`buttons-animated-buttons`): Interactive buttons with slide, fill, arrow, and loading animations for modern interfaces. | Vue: https://tailui.in/r/buttons-animated-buttons.json | React: https://tailui.in/r/react/buttons-animated-buttons.json
+- Engagement & CTA (`buttons-engagement-cta`): Buttons designed to encourage user interaction and clicks. | Vue: https://tailui.in/r/buttons-engagement-cta.json | React: https://tailui.in/r/react/buttons-engagement-cta.json
+- Gradient Buttons (`buttons-gradient-buttons`): Modern gradient buttons with glow effects and hover scaling for AI tools and dashboards. | Vue: https://tailui.in/r/buttons-gradient-buttons.json | React: https://tailui.in/r/react/buttons-gradient-buttons.json
+- Icon Buttons (`buttons-icon-buttons`): Buttons with left-aligned icons for common actions in admin dashboards and AI tools. | Vue: https://tailui.in/r/buttons-icon-buttons.json | React: https://tailui.in/r/react/buttons-icon-buttons.json
+- Management Actions (`buttons-management-actions`): Operational buttons for editing and removing content. | Vue: https://tailui.in/r/buttons-management-actions.json | React: https://tailui.in/r/react/buttons-management-actions.json
+- Navigation & Flow (`buttons-navigation-flow`): Controls for stepping through processes and forms. | Vue: https://tailui.in/r/buttons-navigation-flow.json | React: https://tailui.in/r/react/buttons-navigation-flow.json
+- Neumorphic Buttons (`buttons-neumorphic-buttons`): Soft UI neumorphic buttons with depth and shadow effects for modern admin interfaces. | Vue: https://tailui.in/r/buttons-neumorphic-buttons.json | React: https://tailui.in/r/react/buttons-neumorphic-buttons.json
+- Primary Actions (`buttons-primary-actions`): High intent buttons for main user tasks. | Vue: https://tailui.in/r/buttons-primary-actions.json | React: https://tailui.in/r/react/buttons-primary-actions.json
+- Bonus: SaaS & Fintech (`buttons-bonus-saas-fintech`): Niche actions for specific applications. | Vue: https://tailui.in/r/buttons-bonus-saas-fintech.json | React: https://tailui.in/r/react/buttons-bonus-saas-fintech.json
+- ⭐ Most Common Utility Buttons (Universal) (`buttons-most-common-utility-buttons-universal`): A comprehensive collection of utility buttons for file operations, data actions, system settings, and more. Pure HTML & Tailwind CSS. | Vue: https://tailui.in/r/buttons-most-common-utility-buttons-universal.json | React: https://tailui.in/r/react/buttons-most-common-utility-buttons-universal.json
+
+### Cards (19)
+- AI Model Card (`cards-ai-model-card`): AI model performance tracking card with usage and cost metrics. | Vue: https://tailui.in/r/cards-ai-model-card.json | React: https://tailui.in/r/react/cards-ai-model-card.json
+- Admin User Card (`cards-admin-user-card`): User management card showing role, status, and activity metrics. | Vue: https://tailui.in/r/cards-admin-user-card.json | React: https://tailui.in/r/react/cards-admin-user-card.json
+- CRM: Lead Card (`cards-crm-lead-card`): Kanban-style lead card with status, value, and quick actions. | Vue: https://tailui.in/r/cards-crm-lead-card.json | React: https://tailui.in/r/react/cards-crm-lead-card.json
+- Video Analytics Card (`cards-video-analytics-card`): Video content card with thumbnail, duration, and key performance metrics. | Vue: https://tailui.in/r/cards-video-analytics-card.json | React: https://tailui.in/r/react/cards-video-analytics-card.json
+- E-Commerce Product (`cards-e-commerce-product`): Product card with hover effect, stock status, and quick add button. | Vue: https://tailui.in/r/cards-e-commerce-product.json | React: https://tailui.in/r/react/cards-e-commerce-product.json
+- Education Course Card (`cards-education-course-card`): Course progress card with instructor details and rating. | Vue: https://tailui.in/r/cards-education-course-card.json | React: https://tailui.in/r/react/cards-education-course-card.json
+- Finance: IPO Card (`cards-finance-ipo-card`): Card displaying IPO details, GMP, and status for investment platforms. | Vue: https://tailui.in/r/cards-finance-ipo-card.json | React: https://tailui.in/r/react/cards-finance-ipo-card.json
+- HR Employee Card (`cards-hr-employee-card`): Employee profile with status, contacts, and key details. | Vue: https://tailui.in/r/cards-hr-employee-card.json | React: https://tailui.in/r/react/cards-hr-employee-card.json
+- Header and Footer Card (`cards-header-and-footer-card`): Card with defined header and footer sections. | Vue: https://tailui.in/r/cards-header-and-footer-card.json | React: https://tailui.in/r/react/cards-header-and-footer-card.json
+- Horizontal Card (`cards-horizontal-card`): Side-by-side layout. | Vue: https://tailui.in/r/cards-horizontal-card.json | React: https://tailui.in/r/react/cards-horizontal-card.json
+- Media Card (`cards-media-card`): Card with an image or media area at the top. | Vue: https://tailui.in/r/cards-media-card.json | React: https://tailui.in/r/react/cards-media-card.json
+- Interactive Card (`cards-interactive-card`): Clickable card with hover states. | Vue: https://tailui.in/r/cards-interactive-card.json | React: https://tailui.in/r/react/cards-interactive-card.json
+- Job Posting (`cards-job-posting`): Card for job listings with tags, salary, and company info. | Vue: https://tailui.in/r/cards-job-posting.json | React: https://tailui.in/r/react/cards-job-posting.json
+- Pharma Product (`cards-pharma-product`): Product card for medicine with stock status and prescription alert. | Vue: https://tailui.in/r/cards-pharma-product.json | React: https://tailui.in/r/react/cards-pharma-product.json
+- Real Estate Card (`cards-real-estate-card`): Premium property listing card with carousel-style image and glassmorphism elements. | Vue: https://tailui.in/r/cards-real-estate-card.json | React: https://tailui.in/r/react/cards-real-estate-card.json
+- Sales Pipeline (`cards-sales-pipeline`): CRM deal card with value, probability, and key contacts. | Vue: https://tailui.in/r/cards-sales-pipeline.json | React: https://tailui.in/r/react/cards-sales-pipeline.json
+- Security Alert Card (`cards-security-alert-card`): Critical security threat notification card with immediate action buttons. | Vue: https://tailui.in/r/cards-security-alert-card.json | React: https://tailui.in/r/react/cards-security-alert-card.json
+- Simple Card (`cards-simple-card`): Basic container. | Vue: https://tailui.in/r/cards-simple-card.json | React: https://tailui.in/r/react/cards-simple-card.json
+- Real Estate: Visit Card (`cards-real-estate-visit-card`): Agent-facing card for scheduled site visits with navigation. | Vue: https://tailui.in/r/cards-real-estate-visit-card.json | React: https://tailui.in/r/react/cards-real-estate-visit-card.json
+
+### CategoryPreviews (1)
+- Three Column Category Preview (`categorypreviews-three-column-category-preview`): Grid of categories with images. | Vue: https://tailui.in/r/categorypreviews-three-column-category-preview.json | React: https://tailui.in/r/react/categorypreviews-three-column-category-preview.json
+
+### Checkboxes (7)
+- Standard Checkboxes (`checkboxes-standard-checkboxes`): Clean, custom-styled checkboxes with descriptions and hover states. | Vue: https://tailui.in/r/checkboxes-standard-checkboxes.json | React: https://tailui.in/r/react/checkboxes-standard-checkboxes.json
+- Card Checkboxes (`checkboxes-card-checkboxes`): Rich content selection cards with custom graphics and states. | Vue: https://tailui.in/r/checkboxes-card-checkboxes.json | React: https://tailui.in/r/react/checkboxes-card-checkboxes.json
+- Checkbox Groups (`checkboxes-checkbox-groups`): Organized sections with distinct visual hierarchies. | Vue: https://tailui.in/r/checkboxes-checkbox-groups.json | React: https://tailui.in/r/react/checkboxes-checkbox-groups.json
+- Chip Checkboxes (`checkboxes-chip-checkboxes`): Modern pill-shaped selection chips for filters. | Vue: https://tailui.in/r/checkboxes-chip-checkboxes.json | React: https://tailui.in/r/react/checkboxes-chip-checkboxes.json
+- Premium Checkboxes (`checkboxes-premium-checkboxes`): Custom checkboxes with smooth scale animations and detailed layouts. | Vue: https://tailui.in/r/checkboxes-premium-checkboxes.json | React: https://tailui.in/r/react/checkboxes-premium-checkboxes.json
+- Radio-Style Checkboxes (`checkboxes-radio-style-checkboxes`): Checkboxes disguised as radio buttons with nice hover states. | Vue: https://tailui.in/r/checkboxes-radio-style-checkboxes.json | React: https://tailui.in/r/react/checkboxes-radio-style-checkboxes.json
+- Toggle Switches (`checkboxes-toggle-switches`): Interactive toggle switches with text labels and detailed focusing. | Vue: https://tailui.in/r/checkboxes-toggle-switches.json | React: https://tailui.in/r/react/checkboxes-toggle-switches.json
+
+### CommandPalettes (1)
+- Spotlight ⌘K Command Palette (`commandpalettes-spotlight-k-command-palette`): Raycast/Linear-style command launcher with grouped actions, active selection state, and keyboard shortcut badges. | Vue: https://tailui.in/r/commandpalettes-spotlight-k-command-palette.json | React: https://tailui.in/r/react/commandpalettes-spotlight-k-command-palette.json
+
+### ContactSections (5)
+- Centered Contact (`contactsections-centered-contact`): Centered form in a container. | Vue: https://tailui.in/r/contactsections-centered-contact.json | React: https://tailui.in/r/react/contactsections-centered-contact.json
+- Contact Cards (`contactsections-contact-cards`): Grid of contact options. | Vue: https://tailui.in/r/contactsections-contact-cards.json | React: https://tailui.in/r/react/contactsections-contact-cards.json
+- Dark Split Contact (`contactsections-dark-split-contact`): Dark section with image. | Vue: https://tailui.in/r/contactsections-dark-split-contact.json | React: https://tailui.in/r/react/contactsections-dark-split-contact.json
+- Simple Contact (`contactsections-simple-contact`): Basic contact form. | Vue: https://tailui.in/r/contactsections-simple-contact.json | React: https://tailui.in/r/react/contactsections-simple-contact.json
+- Split with Image Contact (`contactsections-split-with-image-contact`): Form with image on the right. | Vue: https://tailui.in/r/contactsections-split-with-image-contact.json | React: https://tailui.in/r/react/contactsections-split-with-image-contact.json
+
+### CTAs (5)
+- Brand Panel CTA (`ctas-brand-panel-cta`): Centered CTA on brand color. | Vue: https://tailui.in/r/ctas-brand-panel-cta.json | React: https://tailui.in/r/react/ctas-brand-panel-cta.json
+- Simple Centered CTA (`ctas-simple-centered-cta`): Basic centered call to action. | Vue: https://tailui.in/r/ctas-simple-centered-cta.json | React: https://tailui.in/r/react/ctas-simple-centered-cta.json
+- Simple Justified CTA (`ctas-simple-justified-cta`): CTA with text on left and buttons on right. | Vue: https://tailui.in/r/ctas-simple-justified-cta.json | React: https://tailui.in/r/react/ctas-simple-justified-cta.json
+- Split with Image CTA (`ctas-split-with-image-cta`): Dark panel with screenshot. | Vue: https://tailui.in/r/ctas-split-with-image-cta.json | React: https://tailui.in/r/react/ctas-split-with-image-cta.json
+- Two Column CTA (`ctas-two-column-cta`): Basic justified on gray background. | Vue: https://tailui.in/r/ctas-two-column-cta.json | React: https://tailui.in/r/react/ctas-two-column-cta.json
+
+### Dashboards (2)
+- Sidebar Layout (`dashboards-sidebar-layout`): Admin dashboard layout with fixed sidebar and scrollable content area. | Vue: https://tailui.in/r/dashboards-sidebar-layout.json | React: https://tailui.in/r/react/dashboards-sidebar-layout.json
+- Stacked Layout (`dashboards-stacked-layout`): Common application layout with dark nav and page header. | Vue: https://tailui.in/r/dashboards-stacked-layout.json | React: https://tailui.in/r/react/dashboards-stacked-layout.json
+
+### DetailLists (9)
+- Actionable List (`detaillists-actionable-list`): List items with hover-revealed management actions. | Vue: https://tailui.in/r/detaillists-actionable-list.json | React: https://tailui.in/r/react/detaillists-actionable-list.json
+- Detail Lists (`detaillists-detail-lists`): Definition list layout for key-value pairs. | Vue: https://tailui.in/r/detaillists-detail-lists.json | React: https://tailui.in/r/react/detaillists-detail-lists.json
+- Card Grid List (`detaillists-card-grid-list`): Responsive card grid for displaying resources. | Vue: https://tailui.in/r/detaillists-card-grid-list.json | React: https://tailui.in/r/react/detaillists-card-grid-list.json
+- Product Changelog Timeline (`detaillists-product-changelog-timeline`): Vertical rail release timeline with version badges, status pills, and collapsible notes. | Vue: https://tailui.in/r/detaillists-product-changelog-timeline.json | React: https://tailui.in/r/react/detaillists-product-changelog-timeline.json
+- Code Snippets List (`detaillists-code-snippets-list`): Secure display for API keys and configuration values. | Vue: https://tailui.in/r/detaillists-code-snippets-list.json | React: https://tailui.in/r/react/detaillists-code-snippets-list.json
+- Narrow List (`detaillists-narrow-list`): Compact activity stream ideal for sidebars. | Vue: https://tailui.in/r/detaillists-narrow-list.json | React: https://tailui.in/r/react/detaillists-narrow-list.json
+- Sectioned List (`detaillists-sectioned-list`): Categorized settings groupings with clear headers. | Vue: https://tailui.in/r/detaillists-sectioned-list.json | React: https://tailui.in/r/react/detaillists-sectioned-list.json
+- Status List (`detaillists-status-list`): System status indicators with pulsing animations. | Vue: https://tailui.in/r/detaillists-status-list.json | React: https://tailui.in/r/react/detaillists-status-list.json
+- Data Grid List (`detaillists-data-grid-list`): Dense two-column layout for technical details. | Vue: https://tailui.in/r/detaillists-data-grid-list.json | React: https://tailui.in/r/react/detaillists-data-grid-list.json
+
+### Dividers (6)
+- Dividers (`dividers-dividers`): Structural dividers with text labels and mixed styles. | Vue: https://tailui.in/r/dividers-dividers.json | React: https://tailui.in/r/react/dividers-dividers.json
+- With Button (`dividers-with-button`): Divider with a centered action button. | Vue: https://tailui.in/r/dividers-with-button.json | React: https://tailui.in/r/react/dividers-with-button.json
+- With Icon (`dividers-with-icon`): Divider with centered icon. | Vue: https://tailui.in/r/dividers-with-icon.json | React: https://tailui.in/r/react/dividers-with-icon.json
+- With Icon and Text (`dividers-with-icon-and-text`): Divider with both icon and text. | Vue: https://tailui.in/r/dividers-with-icon-and-text.json | React: https://tailui.in/r/react/dividers-with-icon-and-text.json
+- Label Centered (`dividers-label-centered`): Divider with centered text label. | Vue: https://tailui.in/r/dividers-label-centered.json | React: https://tailui.in/r/react/dividers-label-centered.json
+- Label Left (`dividers-label-left`): Divider with text label aligned to the left. | Vue: https://tailui.in/r/dividers-label-left.json | React: https://tailui.in/r/react/dividers-label-left.json
+
+### EmptyStates (5)
+- With Action (`emptystates-with-action`): Includes a primary call-to-action button. | Vue: https://tailui.in/r/emptystates-with-action.json | React: https://tailui.in/r/react/emptystates-with-action.json
+- Illustrated (`emptystates-illustrated`): Uses a larger visual or illustration area. | Vue: https://tailui.in/r/emptystates-illustrated.json | React: https://tailui.in/r/react/emptystates-illustrated.json
+- New Project (`emptystates-new-project`): Encourages content creation. | Vue: https://tailui.in/r/emptystates-new-project.json | React: https://tailui.in/r/react/emptystates-new-project.json
+- Search Results (`emptystates-search-results`): Feedback for empty search queries. | Vue: https://tailui.in/r/emptystates-search-results.json | React: https://tailui.in/r/react/emptystates-search-results.json
+- Simple (`emptystates-simple`): Icon, title, and description. | Vue: https://tailui.in/r/emptystates-simple.json | React: https://tailui.in/r/react/emptystates-simple.json
+
+### FAQs (4)
+- Dark FAQ (`faqs-dark-faq`): Dark theme FAQs | Vue: https://tailui.in/r/faqs-dark-faq.json | React: https://tailui.in/r/react/faqs-dark-faq.json
+- Offset FAQ (`faqs-offset-faq`): Three column grid. | Vue: https://tailui.in/r/faqs-offset-faq.json | React: https://tailui.in/r/react/faqs-offset-faq.json
+- Simple FAQ (`faqs-simple-faq`): Two column FAQ grid. | Vue: https://tailui.in/r/faqs-simple-faq.json | React: https://tailui.in/r/react/faqs-simple-faq.json
+- Two Column FAQ (`faqs-two-column-faq`): Sidebar with questions on right. | Vue: https://tailui.in/r/faqs-two-column-faq.json | React: https://tailui.in/r/react/faqs-two-column-faq.json
+
+### FeatureSections (4)
+- Dark Feature List (`featuresections-dark-feature-list`): Dark themed feature grid. | Vue: https://tailui.in/r/featuresections-dark-feature-list.json | React: https://tailui.in/r/react/featuresections-dark-feature-list.json
+- 2x2 Feature Grid (`featuresections-2x2-feature-grid`): Compact grid of features with icons. | Vue: https://tailui.in/r/featuresections-2x2-feature-grid.json | React: https://tailui.in/r/react/featuresections-2x2-feature-grid.json
+- Simple Three Column (`featuresections-simple-three-column`): Basic 3-column features. | Vue: https://tailui.in/r/featuresections-simple-three-column.json | React: https://tailui.in/r/react/featuresections-simple-three-column.json
+- Split with Screenshot (`featuresections-split-with-screenshot`): Features list with app screenshot on side. | Vue: https://tailui.in/r/featuresections-split-with-screenshot.json | React: https://tailui.in/r/react/featuresections-split-with-screenshot.json
+
+### FileUploaders (5)
+- Drag & Drop Zone (`fileuploaders-drag-drop-zone`): Modern dropzone with scale effects and clear typography. | Vue: https://tailui.in/r/fileuploaders-drag-drop-zone.json | React: https://tailui.in/r/react/fileuploaders-drag-drop-zone.json
+- Profile Photo (`fileuploaders-profile-photo`): Avatar upload with hover overlay and clearer actions. | Vue: https://tailui.in/r/fileuploaders-profile-photo.json | React: https://tailui.in/r/react/fileuploaders-profile-photo.json
+- FileList (`fileuploaders-filelist`): Clean file list with distinct icons and prominent actions. | Vue: https://tailui.in/r/fileuploaders-filelist.json | React: https://tailui.in/r/react/fileuploaders-filelist.json
+- Upload Progress (`fileuploaders-upload-progress`): Detailed file card with animated progress bar. | Vue: https://tailui.in/r/fileuploaders-upload-progress.json | React: https://tailui.in/r/react/fileuploaders-upload-progress.json
+- Simple Button (`fileuploaders-simple-button`): Enhanced upload button with better interaction states. | Vue: https://tailui.in/r/fileuploaders-simple-button.json | React: https://tailui.in/r/react/fileuploaders-simple-button.json
+
+### Filters (5)
+- Date Range (`filters-date-range`): Double input for start and end dates. | Vue: https://tailui.in/r/filters-date-range.json | React: https://tailui.in/r/react/filters-date-range.json
+- Compact Dropdown Filters (`filters-compact-dropdown-filters`): Space-efficient dropdown menus with distinct trigger states and rich menu items. | Vue: https://tailui.in/r/filters-compact-dropdown-filters.json | React: https://tailui.in/r/react/filters-compact-dropdown-filters.json
+- Search with Shortcut (`filters-search-with-shortcut`): Input with leading icon and keyboard shortcut hint. | Vue: https://tailui.in/r/filters-search-with-shortcut.json | React: https://tailui.in/r/react/filters-search-with-shortcut.json
+- Sidebar Filter (`filters-sidebar-filter`): Accordion-style sidebar filters. | Vue: https://tailui.in/r/filters-sidebar-filter.json | React: https://tailui.in/r/react/filters-sidebar-filter.json
+- Active Filters (`filters-active-filters`): Applied filters as removable tags. | Vue: https://tailui.in/r/filters-active-filters.json | React: https://tailui.in/r/react/filters-active-filters.json
+
+### Footers (4)
+- Dark Footer (`footers-dark-footer`): Dark theme footer. | Vue: https://tailui.in/r/footers-dark-footer.json | React: https://tailui.in/r/react/footers-dark-footer.json
+- Newsletter Footer (`footers-newsletter-footer`): Dark footer with signup and compact links. | Vue: https://tailui.in/r/footers-newsletter-footer.json | React: https://tailui.in/r/react/footers-newsletter-footer.json
+- Product Footer (`footers-product-footer`): Multi-column product footer with brief about. | Vue: https://tailui.in/r/footers-product-footer.json | React: https://tailui.in/r/react/footers-product-footer.json
+- Compact Footer (`footers-compact-footer`): Tight footer with essentials only. | Vue: https://tailui.in/r/footers-compact-footer.json | React: https://tailui.in/r/react/footers-compact-footer.json
+
+### Headers (6)
+- Centered Minimal Header (`headers-centered-minimal-header`): Logo anchored center with balanced links. | Vue: https://tailui.in/r/headers-centered-minimal-header.json | React: https://tailui.in/r/react/headers-centered-minimal-header.json
+- Dark Studio Header (`headers-dark-studio-header`): Minimal dark header for creative teams. | Vue: https://tailui.in/r/headers-dark-studio-header.json | React: https://tailui.in/r/react/headers-dark-studio-header.json
+- Docs Header (`headers-docs-header`): Docs-style header with search and version badge. | Vue: https://tailui.in/r/headers-docs-header.json | React: https://tailui.in/r/react/headers-docs-header.json
+- Ecommerce Header (`headers-ecommerce-header`): Retail-style header with search and promo badge. | Vue: https://tailui.in/r/headers-ecommerce-header.json | React: https://tailui.in/r/react/headers-ecommerce-header.json
+- Compact SaaS Header (`headers-compact-saas-header`): Tighter nav with CTA pill. | Vue: https://tailui.in/r/headers-compact-saas-header.json | React: https://tailui.in/r/react/headers-compact-saas-header.json
+- Search-First Header (`headers-search-first-header`): Compact nav with pill search. | Vue: https://tailui.in/r/headers-search-first-header.json | React: https://tailui.in/r/react/headers-search-first-header.json
+
+### HeroSections (4)
+- Dark Hero with Image (`herosections-dark-hero-with-image`): Hero section with background image. | Vue: https://tailui.in/r/herosections-dark-hero-with-image.json | React: https://tailui.in/r/react/herosections-dark-hero-with-image.json
+- Simple Centered Hero (`herosections-simple-centered-hero`): Hero with background blobs. | Vue: https://tailui.in/r/herosections-simple-centered-hero.json | React: https://tailui.in/r/react/herosections-simple-centered-hero.json
+- Split with Image Hero (`herosections-split-with-image-hero`): Text on left, full height image on right. | Vue: https://tailui.in/r/herosections-split-with-image-hero.json | React: https://tailui.in/r/react/herosections-split-with-image-hero.json
+- Hero with App Screenshot (`herosections-hero-with-app-screenshot`): Hero optimized for app showcase. | Vue: https://tailui.in/r/herosections-hero-with-app-screenshot.json | React: https://tailui.in/r/react/herosections-hero-with-app-screenshot.json
+
+### Inputs (16)
+- With Add-ons (`inputs-with-add-ons`): Prefix and suffix elements. | Vue: https://tailui.in/r/inputs-with-add-ons.json | React: https://tailui.in/r/react/inputs-with-add-ons.json
+- Address & Location (`inputs-address-location`): Fields for shipping and billing addresses. | Vue: https://tailui.in/r/inputs-address-location.json | React: https://tailui.in/r/react/inputs-address-location.json
+- Business & Lead Management (`inputs-business-lead-management`): CRM and B2B specific input fields. | Vue: https://tailui.in/r/inputs-business-lead-management.json | React: https://tailui.in/r/react/inputs-business-lead-management.json
+- Content & Notes (`inputs-content-notes`): Textareas and inputs for longer content. | Vue: https://tailui.in/r/inputs-content-notes.json | React: https://tailui.in/r/react/inputs-content-notes.json
+- Dates & Time (`inputs-dates-time`): Pickers for dates, times, and scheduling. | Vue: https://tailui.in/r/inputs-dates-time.json | React: https://tailui.in/r/react/inputs-dates-time.json
+- Fintech (IPO / Payments) (`inputs-fintech-ipo-payments`): Inputs for banking, payments, and investments. | Vue: https://tailui.in/r/inputs-fintech-ipo-payments.json | React: https://tailui.in/r/react/inputs-fintech-ipo-payments.json
+- Floating Label (`inputs-floating-label`): Label moves up when focused. | Vue: https://tailui.in/r/inputs-floating-label.json | React: https://tailui.in/r/react/inputs-floating-label.json
+- With Icon (`inputs-with-icon`): Leading icon for context. | Vue: https://tailui.in/r/inputs-with-icon.json | React: https://tailui.in/r/react/inputs-with-icon.json
+- Identity & Basic Info (`inputs-identity-basic-info`): Standard personal information fields. | Vue: https://tailui.in/r/inputs-identity-basic-info.json | React: https://tailui.in/r/react/inputs-identity-basic-info.json
+- File & Media (`inputs-file-media`): File upload areas and image inputs. | Vue: https://tailui.in/r/inputs-file-media.json | React: https://tailui.in/r/react/inputs-file-media.json
+- Range Slider (`inputs-range-slider`): Slider with stepper controls. | Vue: https://tailui.in/r/inputs-range-slider.json | React: https://tailui.in/r/react/inputs-range-slider.json
+- Rating Input (`inputs-rating-input`): Star, heart, and custom icon ratings. | Vue: https://tailui.in/r/inputs-rating-input.json | React: https://tailui.in/r/react/inputs-rating-input.json
+- Authentication & Security (`inputs-authentication-security`): Password fields and security questions. | Vue: https://tailui.in/r/inputs-authentication-security.json | React: https://tailui.in/r/react/inputs-authentication-security.json
+- Selection Inputs (`inputs-selection-inputs`): Dropdowns, radio buttons, and checkboxes. | Vue: https://tailui.in/r/inputs-selection-inputs.json | React: https://tailui.in/r/react/inputs-selection-inputs.json
+- Toggles & Radios (`inputs-toggles-radios`): Interactive switches and radio cards. | Vue: https://tailui.in/r/inputs-toggles-radios.json | React: https://tailui.in/r/react/inputs-toggles-radios.json
+- Validation States (`inputs-validation-states`): Form validation feedback states. | Vue: https://tailui.in/r/inputs-validation-states.json | React: https://tailui.in/r/react/inputs-validation-states.json
+
+### LogoClouds (3)
+- Dark Logo Cloud (`logoclouds-dark-logo-cloud`): Logo cloud on dark background. | Vue: https://tailui.in/r/logoclouds-dark-logo-cloud.json | React: https://tailui.in/r/react/logoclouds-dark-logo-cloud.json
+- Simple Logo Cloud (`logoclouds-simple-logo-cloud`): Grid of partner logos. | Vue: https://tailui.in/r/logoclouds-simple-logo-cloud.json | React: https://tailui.in/r/react/logoclouds-simple-logo-cloud.json
+- Split Logo Cloud (`logoclouds-split-logo-cloud`): Logo cloud with text on side. | Vue: https://tailui.in/r/logoclouds-split-logo-cloud.json | React: https://tailui.in/r/react/logoclouds-split-logo-cloud.json
+
+### Media (5)
+- Aspect Ratio (`media-aspect-ratio`): Responsive container maintaining aspect ratio. | Vue: https://tailui.in/r/media-aspect-ratio.json | React: https://tailui.in/r/react/media-aspect-ratio.json
+- Avatar Group (`media-avatar-group`): Stacked avatars for team members. | Vue: https://tailui.in/r/media-avatar-group.json | React: https://tailui.in/r/react/media-avatar-group.json
+- Image Grid (`media-image-grid`): Square grid layout for gallery. | Vue: https://tailui.in/r/media-image-grid.json | React: https://tailui.in/r/react/media-image-grid.json
+- Lightbox Thumbnail (`media-lightbox-thumbnail`): Hover effect with expanding icon. | Vue: https://tailui.in/r/media-lightbox-thumbnail.json | React: https://tailui.in/r/react/media-lightbox-thumbnail.json
+- Video Player UI (`media-video-player-ui`): Mock video player with controls. | Vue: https://tailui.in/r/media-video-player-ui.json | React: https://tailui.in/r/react/media-video-player-ui.json
+
+### Menus (5)
+- Avatar Menu (`menus-avatar-menu`): Profile menu with online indicator and user details. | Vue: https://tailui.in/r/menus-avatar-menu.json | React: https://tailui.in/r/react/menus-avatar-menu.json
+- Context Menu (`menus-context-menu`): Refined kebab menu with floating aesthetics. | Vue: https://tailui.in/r/menus-context-menu.json | React: https://tailui.in/r/react/menus-context-menu.json
+- Icon Menu (`menus-icon-menu`): Advanced dropdown with clear icon actions. | Vue: https://tailui.in/r/menus-icon-menu.json | React: https://tailui.in/r/react/menus-icon-menu.json
+- Sectioned Menu (`menus-sectioned-menu`): Sectioned dropdown with premium finishes. | Vue: https://tailui.in/r/menus-sectioned-menu.json | React: https://tailui.in/r/react/menus-sectioned-menu.json
+- Simple Menu (`menus-simple-menu`): Polished dropdown with smooth animations. | Vue: https://tailui.in/r/menus-simple-menu.json | React: https://tailui.in/r/react/menus-simple-menu.json
+
+### Modals (3)
+- Destructive Modal (`modals-destructive-modal`): Warning modal for destructive actions like delete or deactivate. | Vue: https://tailui.in/r/modals-destructive-modal.json | React: https://tailui.in/r/react/modals-destructive-modal.json
+- Form Modal (`modals-form-modal`): Modal with form inputs for data modification. | Vue: https://tailui.in/r/modals-form-modal.json | React: https://tailui.in/r/react/modals-form-modal.json
+- Simple Modal (`modals-simple-modal`): Basic modal with icon, title, description and action button. | Vue: https://tailui.in/r/modals-simple-modal.json | React: https://tailui.in/r/react/modals-simple-modal.json
+
+### Newsletter (4)
+- Card Newsletter (`newsletter-card-newsletter`): Newsletter in a dark card. | Vue: https://tailui.in/r/newsletter-card-newsletter.json | React: https://tailui.in/r/react/newsletter-card-newsletter.json
+- Dark Newsletter (`newsletter-dark-newsletter`): Newsletter with branded background. | Vue: https://tailui.in/r/newsletter-dark-newsletter.json | React: https://tailui.in/r/react/newsletter-dark-newsletter.json
+- Side-by-Side Newsletter (`newsletter-side-by-side-newsletter`): Newsletter with info grid. | Vue: https://tailui.in/r/newsletter-side-by-side-newsletter.json | React: https://tailui.in/r/react/newsletter-side-by-side-newsletter.json
+- Simple Centered Newsletter (`newsletter-simple-centered-newsletter`): Basic newsletter form. | Vue: https://tailui.in/r/newsletter-simple-centered-newsletter.json | React: https://tailui.in/r/react/newsletter-simple-centered-newsletter.json
+
+### Pages (21)
+- About Us - Dark (`pages-about-us-dark`): Dark themed about page. | Vue: https://tailui.in/r/pages-about-us-dark.json | React: https://tailui.in/r/react/pages-about-us-dark.json
+- About Us - Team Grid (`pages-about-us-team-grid`): Team focused about page. | Vue: https://tailui.in/r/pages-about-us-team-grid.json | React: https://tailui.in/r/react/pages-about-us-team-grid.json
+- About Us - Simple (`pages-about-us-simple`): Text-focused about page. | Vue: https://tailui.in/r/pages-about-us-simple.json | React: https://tailui.in/r/react/pages-about-us-simple.json
+- About Us - Split (`pages-about-us-split`): Split screen about page. | Vue: https://tailui.in/r/pages-about-us-split.json | React: https://tailui.in/r/react/pages-about-us-split.json
+- About Us Page (`pages-about-us-page`): A comprehensive About Us page structure with team, stats, and mission. | Vue: https://tailui.in/r/pages-about-us-page.json | React: https://tailui.in/r/react/pages-about-us-page.json
+- Agency Landing Page (`pages-agency-landing-page`): Minimalist agency portfolio. | Vue: https://tailui.in/r/pages-agency-landing-page.json | React: https://tailui.in/r/react/pages-agency-landing-page.json
+- Coming Soon Page (`pages-coming-soon-page`): A dark themed coming soon page with email signup. | Vue: https://tailui.in/r/pages-coming-soon-page.json | React: https://tailui.in/r/react/pages-coming-soon-page.json
+- Coming Soon - Newsletter (`pages-coming-soon-newsletter`): Newsletter focus. | Vue: https://tailui.in/r/pages-coming-soon-newsletter.json | React: https://tailui.in/r/react/pages-coming-soon-newsletter.json
+- Coming Soon - Simple (`pages-coming-soon-simple`): Minimal Coming Soon. | Vue: https://tailui.in/r/pages-coming-soon-simple.json | React: https://tailui.in/r/react/pages-coming-soon-simple.json
+- Coming Soon - Split (`pages-coming-soon-split`): Split screen launch page. | Vue: https://tailui.in/r/pages-coming-soon-split.json | React: https://tailui.in/r/react/pages-coming-soon-split.json
+- Coming Soon - Video Background (`pages-coming-soon-video-background`): Immersive video background launch. | Vue: https://tailui.in/r/pages-coming-soon-video-background.json | React: https://tailui.in/r/react/pages-coming-soon-video-background.json
+- HR Landing Page (`pages-hr-landing-page`): A modern, high-converting landing page for an HR SaaS. | Vue: https://tailui.in/r/pages-hr-landing-page.json | React: https://tailui.in/r/react/pages-hr-landing-page.json
+- Modern SaaS Landing Page (`pages-modern-saas-landing-page`): A richer landing page with hero, features, and newsletter sections. | Vue: https://tailui.in/r/pages-modern-saas-landing-page.json | React: https://tailui.in/r/react/pages-modern-saas-landing-page.json
+- Lead Details Page (`pages-lead-details-page`): CRM style lead details with activity feed. | Vue: https://tailui.in/r/pages-lead-details-page.json | React: https://tailui.in/r/react/pages-lead-details-page.json
+- Mobile App Landing (`pages-mobile-app-landing`): App showcase with phone mockup. | Vue: https://tailui.in/r/pages-mobile-app-landing.json | React: https://tailui.in/r/react/pages-mobile-app-landing.json
+- 404 - Background (`pages-404-background`): Full background 404 page. | Vue: https://tailui.in/r/pages-404-background.json | React: https://tailui.in/r/react/pages-404-background.json
+- 404 - Dark (`pages-404-dark`): Dark theme 404 page. | Vue: https://tailui.in/r/pages-404-dark.json | React: https://tailui.in/r/react/pages-404-dark.json
+- 404 Page (`pages-404-page`): A split layout 404 page with an image. | Vue: https://tailui.in/r/pages-404-page.json | React: https://tailui.in/r/react/pages-404-page.json
+- 404 - Simple (`pages-404-simple`): Minimal 404 page. | Vue: https://tailui.in/r/pages-404-simple.json | React: https://tailui.in/r/react/pages-404-simple.json
+- 404 - Split (`pages-404-split`): Split screen 404 page. | Vue: https://tailui.in/r/pages-404-split.json | React: https://tailui.in/r/react/pages-404-split.json
+- Photography Landing (`pages-photography-landing`): Dark masonry portfolio for photographers. | Vue: https://tailui.in/r/pages-photography-landing.json | React: https://tailui.in/r/react/pages-photography-landing.json
+
+### Pagination (5)
+- Pagination with options (`pagination-pagination-with-options`): Compact pagination with rows per page selector. | Vue: https://tailui.in/r/pagination-pagination-with-options.json | React: https://tailui.in/r/react/pagination-pagination-with-options.json
+- Load More Button (`pagination-load-more-button`): Simple button to load more content. | Vue: https://tailui.in/r/pagination-load-more-button.json | React: https://tailui.in/r/react/pagination-load-more-button.json
+- Numbered Pagination (`pagination-numbered-pagination`): Full numbered pagination with stats. | Vue: https://tailui.in/r/pagination-numbered-pagination.json | React: https://tailui.in/r/react/pagination-numbered-pagination.json
+- Simple Pagination (`pagination-simple-pagination`): Minimal pagination with previous/next links and page numbers. | Vue: https://tailui.in/r/pagination-simple-pagination.json | React: https://tailui.in/r/react/pagination-simple-pagination.json
+- Split Pagination (`pagination-split-pagination`): Pagination with Previous/Next buttons. | Vue: https://tailui.in/r/pagination-split-pagination.json | React: https://tailui.in/r/react/pagination-split-pagination.json
+
+### Pricing (6)
+- Comparison Table (`pricing-comparison-table`): Table comparing features across planes. | Vue: https://tailui.in/r/pricing-comparison-table.json | React: https://tailui.in/r/react/pricing-comparison-table.json
+- Four Tiers (`pricing-four-tiers`): Compact comparison of four plans. | Vue: https://tailui.in/r/pricing-four-tiers.json | React: https://tailui.in/r/react/pricing-four-tiers.json
+- Interactive Billing Toggle Pricing (`pricing-interactive-billing-toggle-pricing`): Working Monthly/Yearly pricing table using pure CSS :has() state to swap prices and annual savings. | Vue: https://tailui.in/r/pricing-interactive-billing-toggle-pricing.json | React: https://tailui.in/r/react/pricing-interactive-billing-toggle-pricing.json
+- Single Price Simple (`pricing-single-price-simple`): Single tier with feature list. | Vue: https://tailui.in/r/pricing-single-price-simple.json | React: https://tailui.in/r/react/pricing-single-price-simple.json
+- Dark Pricing (`pricing-dark-pricing`): Pricing section with dark background. | Vue: https://tailui.in/r/pricing-dark-pricing.json | React: https://tailui.in/r/react/pricing-dark-pricing.json
+- Three Tiers (`pricing-three-tiers`): Classic three-tier pricing table. | Vue: https://tailui.in/r/pricing-three-tiers.json | React: https://tailui.in/r/react/pricing-three-tiers.json
+
+### ProductCards (7)
+- Product with Color Swatches (`productcards-product-with-color-swatches`): Card including color selection. | Vue: https://tailui.in/r/productcards-product-with-color-swatches.json | React: https://tailui.in/r/react/productcards-product-with-color-swatches.json
+- Compact Grid Card (`productcards-compact-grid-card`): Small grid-friendly tile. | Vue: https://tailui.in/r/productcards-compact-grid-card.json | React: https://tailui.in/r/react/productcards-compact-grid-card.json
+- Feature Split Card (`productcards-feature-split-card`): Wide spotlight layout. | Vue: https://tailui.in/r/productcards-feature-split-card.json | React: https://tailui.in/r/react/productcards-feature-split-card.json
+- Horizontal Item (`productcards-horizontal-item`): Cart item style. | Vue: https://tailui.in/r/productcards-horizontal-item.json | React: https://tailui.in/r/react/productcards-horizontal-item.json
+- Product List Card (`productcards-product-list-card`): Detailed card with description. | Vue: https://tailui.in/r/productcards-product-list-card.json | React: https://tailui.in/r/react/productcards-product-list-card.json
+- Quick View Hover (`productcards-quick-view-hover`): Shows button on hover. | Vue: https://tailui.in/r/productcards-quick-view-hover.json | React: https://tailui.in/r/react/productcards-quick-view-hover.json
+- Simple Product (`productcards-simple-product`): Compact modern card. | Vue: https://tailui.in/r/productcards-simple-product.json | React: https://tailui.in/r/react/productcards-simple-product.json
+
+### ProductOverviews (1)
+- Product Overview with Gallery (`productoverviews-product-overview-with-gallery`): Standard ecommerce product page. | Vue: https://tailui.in/r/productoverviews-product-overview-with-gallery.json | React: https://tailui.in/r/react/productoverviews-product-overview-with-gallery.json
+
+### ProgressBars (5)
+- Circular Progress (`progressbars-circular-progress`): SVG-based circular progress indicators. | Vue: https://tailui.in/r/progressbars-circular-progress.json | React: https://tailui.in/r/react/progressbars-circular-progress.json
+- Progress with Label (`progressbars-progress-with-label`): Bar with descriptive label and percent. | Vue: https://tailui.in/r/progressbars-progress-with-label.json | React: https://tailui.in/r/react/progressbars-progress-with-label.json
+- Simple Progress Bar (`progressbars-simple-progress-bar`): Basic minimal progress bar. | Vue: https://tailui.in/r/progressbars-simple-progress-bar.json | React: https://tailui.in/r/react/progressbars-simple-progress-bar.json
+- Striped Progress (`progressbars-striped-progress`): Striped pattern to indicate activity. | Vue: https://tailui.in/r/progressbars-striped-progress.json | React: https://tailui.in/r/react/progressbars-striped-progress.json
+- Vertical Progress (`progressbars-vertical-progress`): Vertical bars for comparative progress. | Vue: https://tailui.in/r/progressbars-vertical-progress.json | React: https://tailui.in/r/react/progressbars-vertical-progress.json
+
+### RadioGroups (5)
+- Detail Cards (`radiogroups-detail-cards`): Expanded cards with custom radio indicators and details. | Vue: https://tailui.in/r/radiogroups-detail-cards.json | React: https://tailui.in/r/react/radiogroups-detail-cards.json
+- Color Picker (`radiogroups-color-picker`): Visual color selection with clear active states. | Vue: https://tailui.in/r/radiogroups-color-picker.json | React: https://tailui.in/r/react/radiogroups-color-picker.json
+- Inline Chips (`radiogroups-inline-chips`): Compact selection chips. | Vue: https://tailui.in/r/radiogroups-inline-chips.json | React: https://tailui.in/r/react/radiogroups-inline-chips.json
+- List Group (`radiogroups-list-group`): A vertical list with descriptions and enhanced hit areas. | Vue: https://tailui.in/r/radiogroups-list-group.json | React: https://tailui.in/r/react/radiogroups-list-group.json
+- Pricing Cards (`radiogroups-pricing-cards`): Comparison cards with a 'Popular' badge. | Vue: https://tailui.in/r/radiogroups-pricing-cards.json | React: https://tailui.in/r/react/radiogroups-pricing-cards.json
+
+### RangeInput (5)
+- Dual Range (`rangeinput-dual-range`): Simulated dual-thumb range input. | Vue: https://tailui.in/r/rangeinput-dual-range.json | React: https://tailui.in/r/react/rangeinput-dual-range.json
+- Simple Range (`rangeinput-simple-range`): Basic slider with refined blue accent. | Vue: https://tailui.in/r/rangeinput-simple-range.json | React: https://tailui.in/r/react/rangeinput-simple-range.json
+- With Steps (`rangeinput-with-steps`): Slider forcing specific increments with labels. | Vue: https://tailui.in/r/rangeinput-with-steps.json | React: https://tailui.in/r/react/rangeinput-with-steps.json
+- With Ticks (`rangeinput-with-ticks`): Visual markers along the track with labels. | Vue: https://tailui.in/r/rangeinput-with-ticks.json | React: https://tailui.in/r/react/rangeinput-with-ticks.json
+- Volume Slider (`rangeinput-volume-slider`): With accompanying icon and current value. | Vue: https://tailui.in/r/rangeinput-volume-slider.json | React: https://tailui.in/r/react/rangeinput-volume-slider.json
+
+### Reviews (4)
+- Compact Dark Social Review (`reviews-compact-dark-social-review`): A dark-themed social media style review card. | Vue: https://tailui.in/r/reviews-compact-dark-social-review.json | React: https://tailui.in/r/react/reviews-compact-dark-social-review.json
+- Compact Grid Reviews (`reviews-compact-grid-reviews`): Dense review cards with star ratings and timestamps. | Vue: https://tailui.in/r/reviews-compact-grid-reviews.json | React: https://tailui.in/r/react/reviews-compact-grid-reviews.json
+- Compact List Reviews (`reviews-compact-list-reviews`): Minimalist list-style reviews great for comment sections or activity feeds. | Vue: https://tailui.in/r/reviews-compact-list-reviews.json | React: https://tailui.in/r/react/reviews-compact-list-reviews.json
+- Compact Single Review (`reviews-compact-single-review`): A concise review card suitable for sidebars or dense grids. | Vue: https://tailui.in/r/reviews-compact-single-review.json | React: https://tailui.in/r/react/reviews-compact-single-review.json
+
+### Selects (5)
+- Custom Dropdown (`selects-custom-dropdown`): Rich dropdown with user avatars and secondary actions. | Vue: https://tailui.in/r/selects-custom-dropdown.json | React: https://tailui.in/r/react/selects-custom-dropdown.json
+- Currency Select (`selects-currency-select`): Compact select with embedded unit indicator. | Vue: https://tailui.in/r/selects-currency-select.json | React: https://tailui.in/r/react/selects-currency-select.json
+- Multi-Select Tags (`selects-multi-select-tags`): Modern tag inputs with distinct remove actions. | Vue: https://tailui.in/r/selects-multi-select-tags.json | React: https://tailui.in/r/react/selects-multi-select-tags.json
+- Native Select (`selects-native-select`): Enhanced native select with custom chevron. | Vue: https://tailui.in/r/selects-native-select.json | React: https://tailui.in/r/react/selects-native-select.json
+- Live Status (`selects-live-status`): Select with an animated status indicator. | Vue: https://tailui.in/r/selects-live-status.json | React: https://tailui.in/r/react/selects-live-status.json
+
+### Settings (3)
+- Delete Account (`settings-delete-account`): Destructive action section for account deletion. | Vue: https://tailui.in/r/settings-delete-account.json | React: https://tailui.in/r/react/settings-delete-account.json
+- Notification Settings (`settings-notification-settings`): Email and push notification preferences. | Vue: https://tailui.in/r/settings-notification-settings.json | React: https://tailui.in/r/react/settings-notification-settings.json
+- Profile Settings (`settings-profile-settings`): General profile information form. | Vue: https://tailui.in/r/settings-profile-settings.json | React: https://tailui.in/r/react/settings-profile-settings.json
+
+### ShoppingCarts (5)
+- Cart Dropdown (`shoppingcarts-cart-dropdown`): Static preview of an open cart dropdown. | Vue: https://tailui.in/r/shoppingcarts-cart-dropdown.json | React: https://tailui.in/r/react/shoppingcarts-cart-dropdown.json
+- Cart Summary (`shoppingcarts-cart-summary`): Order summary box with calculations. | Vue: https://tailui.in/r/shoppingcarts-cart-summary.json | React: https://tailui.in/r/react/shoppingcarts-cart-summary.json
+- Empty Cart (`shoppingcarts-empty-cart`): State when cart has no items. | Vue: https://tailui.in/r/shoppingcarts-empty-cart.json | React: https://tailui.in/r/react/shoppingcarts-empty-cart.json
+- Full Page Cart (`shoppingcarts-full-page-cart`): Detailed cart page layout. | Vue: https://tailui.in/r/shoppingcarts-full-page-cart.json | React: https://tailui.in/r/react/shoppingcarts-full-page-cart.json
+- Slide-Over Cart (`shoppingcarts-slide-over-cart`): Static sidebar cart. | Vue: https://tailui.in/r/shoppingcarts-slide-over-cart.json | React: https://tailui.in/r/react/shoppingcarts-slide-over-cart.json
+
+### Skeletons (1)
+- AI & Dashboard Skeleton Loaders (`skeletons-ai-dashboard-skeleton-loaders`): Pulse-animated loading placeholders for AI streaming answers, KPI cards, and table rows. | Vue: https://tailui.in/r/skeletons-ai-dashboard-skeleton-loaders.json | React: https://tailui.in/r/react/skeletons-ai-dashboard-skeleton-loaders.json
+
+### SkipLink (5)
+- Basic Pop-in (`skiplink-basic-pop-in`): Drops down when focused. | Vue: https://tailui.in/r/skiplink-basic-pop-in.json | React: https://tailui.in/r/react/skiplink-basic-pop-in.json
+- Center Button (`skiplink-center-button`): Prominent call to action style. | Vue: https://tailui.in/r/skiplink-center-button.json | React: https://tailui.in/r/react/skiplink-center-button.json
+- Fixed Position (`skiplink-fixed-position`): Appears fixed in the viewport corner (Click then Tab). | Vue: https://tailui.in/r/skiplink-fixed-position.json | React: https://tailui.in/r/react/skiplink-fixed-position.json
+- Ghost Style (`skiplink-ghost-style`): Subtle style for dark backgrounds. | Vue: https://tailui.in/r/skiplink-ghost-style.json | React: https://tailui.in/r/react/skiplink-ghost-style.json
+- Full Width Slide (`skiplink-full-width-slide`): Slides down from the top. | Vue: https://tailui.in/r/skiplink-full-width-slide.json | React: https://tailui.in/r/react/skiplink-full-width-slide.json
+
+### Stats (5)
+- AI Credits & Token Usage Meter (`stats-ai-credits-token-usage-meter`): Segmented AI token quota tracker with input/output/cached breakdown and auto-reload toggle. | Vue: https://tailui.in/r/stats-ai-credits-token-usage-meter.json | React: https://tailui.in/r/react/stats-ai-credits-token-usage-meter.json
+- Dark Compact Dashboard (`stats-dark-compact-dashboard`): A high-density data card in dark mode, suitable for dashboards. | Vue: https://tailui.in/r/stats-dark-compact-dashboard.json | React: https://tailui.in/r/react/stats-dark-compact-dashboard.json
+- Compact Stats with Action (`stats-compact-stats-with-action`): Stats cards with a primary icon and formatted footer action. | Vue: https://tailui.in/r/stats-compact-stats-with-action.json | React: https://tailui.in/r/react/stats-compact-stats-with-action.json
+- Compact Simple Stats (`stats-compact-simple-stats`): Minimalist cards with icons, values, and trend indicators. | Vue: https://tailui.in/r/stats-compact-simple-stats.json | React: https://tailui.in/r/react/stats-compact-simple-stats.json
+- Mixed Media Stats (`stats-mixed-media-stats`): Compact cards integrating images and gradients with statistical data. | Vue: https://tailui.in/r/stats-mixed-media-stats.json | React: https://tailui.in/r/react/stats-mixed-media-stats.json
+
+### Steps (10)
+- Course Enrollment (EdTech) (`steps-course-enrollment-edtech`): Icon-based steps for friendly onboarding. | Vue: https://tailui.in/r/steps-course-enrollment-edtech.json | React: https://tailui.in/r/react/steps-course-enrollment-edtech.json
+- Event Registration & Ticketing (`steps-event-registration-ticketing`): Minimal progress bar focusing on payment flow. | Vue: https://tailui.in/r/steps-event-registration-ticketing.json | React: https://tailui.in/r/react/steps-event-registration-ticketing.json
+- IPO Application Flow (`steps-ipo-application-flow`): Horizontal steps with checkmarks for completion. | Vue: https://tailui.in/r/steps-ipo-application-flow.json | React: https://tailui.in/r/react/steps-ipo-application-flow.json
+- Job Application Process (`steps-job-application-process`): Vertical stepper for long forms. | Vue: https://tailui.in/r/steps-job-application-process.json | React: https://tailui.in/r/react/steps-job-application-process.json
+- KYC Verification Flow (`steps-kyc-verification-flow`): Linear progress with status badges. | Vue: https://tailui.in/r/steps-kyc-verification-flow.json | React: https://tailui.in/r/react/steps-kyc-verification-flow.json
+- Lead Qualification Funnel (`steps-lead-qualification-funnel`): Pipeline style progress bar. | Vue: https://tailui.in/r/steps-lead-qualification-funnel.json | React: https://tailui.in/r/react/steps-lead-qualification-funnel.json
+- Loan Application Flow (`steps-loan-application-flow`): Step + progress percentage. | Vue: https://tailui.in/r/steps-loan-application-flow.json | React: https://tailui.in/r/react/steps-loan-application-flow.json
+- Product Onboarding Wizard (`steps-product-onboarding-wizard`): Checklist style for activation tasks. | Vue: https://tailui.in/r/steps-product-onboarding-wizard.json | React: https://tailui.in/r/react/steps-product-onboarding-wizard.json
+- Real Estate Site Visit Scheduling (`steps-real-estate-site-visit-scheduling`): Timeline stepper with dates and color coded status. | Vue: https://tailui.in/r/steps-real-estate-site-visit-scheduling.json | React: https://tailui.in/r/react/steps-real-estate-site-visit-scheduling.json
+- Subscription Checkout Flow (`steps-subscription-checkout-flow`): Compact steps with numbers. | Vue: https://tailui.in/r/steps-subscription-checkout-flow.json | React: https://tailui.in/r/react/steps-subscription-checkout-flow.json
+
+### Tables (13)
+- Action Table (`tables-action-table`): Table with row actions. | Vue: https://tailui.in/r/tables-action-table.json | React: https://tailui.in/r/react/tables-action-table.json
+- Avatar Table (`tables-avatar-table`): Table with user avatars. | Vue: https://tailui.in/r/tables-avatar-table.json | React: https://tailui.in/r/react/tables-avatar-table.json
+- CRM Leads List (`tables-crm-leads-list`): Sales leads table for CRM with lead status and salesperson assignment. | Vue: https://tailui.in/r/tables-crm-leads-list.json | React: https://tailui.in/r/react/tables-crm-leads-list.json
+- Table with Checkboxes (`tables-table-with-checkboxes`): A table with checkboxes for selecting rows. | Vue: https://tailui.in/r/tables-table-with-checkboxes.json | React: https://tailui.in/r/react/tables-table-with-checkboxes.json
+- Dense Table (`tables-dense-table`): A compact table optimized for high information density. | Vue: https://tailui.in/r/tables-dense-table.json | React: https://tailui.in/r/react/tables-dense-table.json
+- Enhanced Table Cards (`tables-enhanced-table-cards`): A feature-rich table with status badges, source icons, and hover-revealed action buttons. | Vue: https://tailui.in/r/tables-enhanced-table-cards.json | React: https://tailui.in/r/react/tables-enhanced-table-cards.json
+- IPO Listing & GMP Table (`tables-ipo-listing-gmp-table`): IPO tracking table with price bands, Grey Market Premium (GMP), and subscription data. | Vue: https://tailui.in/r/tables-ipo-listing-gmp-table.json | React: https://tailui.in/r/react/tables-ipo-listing-gmp-table.json
+- Market Movers (`tables-market-movers`): Stock market gainers and losers table with percentage change indicators. | Vue: https://tailui.in/r/tables-market-movers.json | React: https://tailui.in/r/react/tables-market-movers.json
+- Real Estate Site Visits (`tables-real-estate-site-visits`): Property visit schedule table with property images and client details. | Vue: https://tailui.in/r/tables-real-estate-site-visits.json | React: https://tailui.in/r/react/tables-real-estate-site-visits.json
+- Simple Table (`tables-simple-table`): Basic data table. | Vue: https://tailui.in/r/tables-simple-table.json | React: https://tailui.in/r/react/tables-simple-table.json
+- Sortable Table (`tables-sortable-table`): Headers with sort indicators. | Vue: https://tailui.in/r/tables-sortable-table.json | React: https://tailui.in/r/react/tables-sortable-table.json
+- Sticky Header Table (`tables-sticky-header-table`): A table with a sticky header, ideal for long lists. | Vue: https://tailui.in/r/tables-sticky-header-table.json | React: https://tailui.in/r/react/tables-sticky-header-table.json
+- Striped Table (`tables-striped-table`): Zebra-striping for readability. | Vue: https://tailui.in/r/tables-striped-table.json | React: https://tailui.in/r/react/tables-striped-table.json
+
+### Tabs (2)
+- Underline Icon Tabs (`tabs-underline-icon-tabs`): Underline navigation tabs with icons, count badges, and zero-JS panel switching. | Vue: https://tailui.in/r/tabs-underline-icon-tabs.json | React: https://tailui.in/r/react/tabs-underline-icon-tabs.json
+- Segmented Pill Tabs (`tabs-segmented-pill-tabs`): Working pure-CSS tab switcher using radio inputs and Tailwind v4 :has() selectors with zero JavaScript. | Vue: https://tailui.in/r/tabs-segmented-pill-tabs.json | React: https://tailui.in/r/react/tabs-segmented-pill-tabs.json
+
+### TeamSections (5)
+- Dark Team Section (`teamsections-dark-team-section`): Dark theme listing. | Vue: https://tailui.in/r/teamsections-dark-team-section.json | React: https://tailui.in/r/react/teamsections-dark-team-section.json
+- Full Width with Bio (`teamsections-full-width-with-bio`): Another grid variant. | Vue: https://tailui.in/r/teamsections-full-width-with-bio.json | React: https://tailui.in/r/react/teamsections-full-width-with-bio.json
+- Grid with Large Images (`teamsections-grid-with-large-images`): Team grid with larger images and bios. | Vue: https://tailui.in/r/teamsections-grid-with-large-images.json | React: https://tailui.in/r/react/teamsections-grid-with-large-images.json
+- Simple Grid Team (`teamsections-simple-grid-team`): Grid of team members with photos. | Vue: https://tailui.in/r/teamsections-simple-grid-team.json | React: https://tailui.in/r/react/teamsections-simple-grid-team.json
+- With Small Images (`teamsections-with-small-images`): Minimal team list with avatars. | Vue: https://tailui.in/r/teamsections-with-small-images.json | React: https://tailui.in/r/react/teamsections-with-small-images.json
+
+### Textareas (5)
+- Chat Input (`textareas-chat-input`): ChatGPT-style rounded input with attachment and send buttons. | Vue: https://tailui.in/r/textareas-chat-input.json | React: https://tailui.in/r/react/textareas-chat-input.json
+- Auto Resize (`textareas-auto-resize`): Unbounded height textarea that grows with content. | Vue: https://tailui.in/r/textareas-auto-resize.json | React: https://tailui.in/r/react/textareas-auto-resize.json
+- Comment Box (`textareas-comment-box`): Chat-like comment input with an avatar. | Vue: https://tailui.in/r/textareas-comment-box.json | React: https://tailui.in/r/react/textareas-comment-box.json
+- Markdown Editor (`textareas-markdown-editor`): A modern, tabbed content editor with rich formatting toolbar. | Vue: https://tailui.in/r/textareas-markdown-editor.json | React: https://tailui.in/r/react/textareas-markdown-editor.json
+- Simple Textarea (`textareas-simple-textarea`): Clean rounded textarea with character count footer. | Vue: https://tailui.in/r/textareas-simple-textarea.json | React: https://tailui.in/r/react/textareas-simple-textarea.json
+
+### Toasts (1)
+- Stacked Notification Toasts (`toasts-stacked-notification-toasts`): Sonner-style toast feed with Undo/Retry actions, progress state, and working pure-CSS dismiss toggles. | Vue: https://tailui.in/r/toasts-stacked-notification-toasts.json | React: https://tailui.in/r/react/toasts-stacked-notification-toasts.json
+
+### Toggles (5)
+- Icon Toggle (`toggles-icon-toggle`): Visual feedback with check and cross icons inside the thumb. | Vue: https://tailui.in/r/toggles-icon-toggle.json | React: https://tailui.in/r/react/toggles-icon-toggle.json
+- With Label (`toggles-with-label`): Toggle with title and description text. | Vue: https://tailui.in/r/toggles-with-label.json | React: https://tailui.in/r/react/toggles-with-label.json
+- Setting Toggle (`toggles-setting-toggle`): List-item style toggle commonly found in settings. | Vue: https://tailui.in/r/toggles-setting-toggle.json | React: https://tailui.in/r/react/toggles-setting-toggle.json
+- Short Toggle (`toggles-short-toggle`): Minimalist, thinner track style. | Vue: https://tailui.in/r/toggles-short-toggle.json | React: https://tailui.in/r/react/toggles-short-toggle.json
+- Simple Toggle (`toggles-simple-toggle`): Smooth, modern switch with refined shadows. | Vue: https://tailui.in/r/toggles-simple-toggle.json | React: https://tailui.in/r/react/toggles-simple-toggle.json

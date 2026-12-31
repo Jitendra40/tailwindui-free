@@ -33,9 +33,14 @@ import {
     Users,
     Settings,
     Sparkles,
+    Bot,
     Lock,
     LayoutDashboard,
     Grid2x2,
+    Command,
+    Columns3,
+    BellRing,
+    Loader,
 } from 'lucide-vue-next'
 
 export interface NavigationItem {
@@ -82,6 +87,7 @@ export const navigationData: NavigationGroup[] = [
         title: "Modern & 3D",
         items: [
             { name: 'Animated & 3D', href: '/animated-3d', icon: Sparkles, color: 'text-violet-500', bg: 'bg-violet-50', isNew: true },
+            { name: 'AI Chat UI', href: '/ai-chat-ui', icon: Bot, color: 'text-indigo-500', bg: 'bg-indigo-50', isNew: true },
         ]
     },
     {
@@ -101,6 +107,8 @@ export const navigationData: NavigationGroup[] = [
     {
         title: "Navigation",
         items: [
+            { name: 'Tabs', href: '/tabs', icon: Columns3, color: 'text-indigo-500', bg: 'bg-indigo-50', isNew: true },
+            { name: 'Command Palettes', href: '/command-palettes', icon: Command, color: 'text-violet-500', bg: 'bg-violet-50', isNew: true },
             { name: 'Breadcrumbs', href: '/breadcrumbs', icon: ChevronRight, color: 'text-indigo-500', bg: 'bg-indigo-50' },
             { name: 'Pagination', href: '/pagination', icon: ArrowLeftRight, color: 'text-green-500', bg: 'bg-green-50' },
             { name: 'Steps', href: '/steps', icon: ListOrdered, color: 'text-teal-600', bg: 'bg-teal-50' },
@@ -112,6 +120,8 @@ export const navigationData: NavigationGroup[] = [
     {
         title: "Data Display",
         items: [
+            { name: 'Toasts', href: '/toasts', icon: BellRing, color: 'text-emerald-500', bg: 'bg-emerald-50', isNew: true },
+            { name: 'Skeletons', href: '/skeletons', icon: Loader, color: 'text-sky-500', bg: 'bg-sky-50', isNew: true },
             { name: 'Badges', href: '/badges', icon: Shield, color: 'text-purple-500', bg: 'bg-purple-50' },
             { name: 'Cards', href: '/cards', icon: Layout, color: 'text-gray-500', bg: 'bg-gray-50' },
             { name: 'Tables', href: '/tables', icon: Table2, color: 'text-gray-600', bg: 'bg-gray-100' },

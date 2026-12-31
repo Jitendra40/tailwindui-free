@@ -2,6 +2,8 @@
 import SimpleLogin from "@/components/Auth/SimpleLogin.vue"
 import SplitScreenLogin from "@/components/Auth/SplitScreenLogin.vue"
 import TwoFactor from "@/components/Auth/TwoFactor.vue"
+import PasskeyBiometricAuth from "@/components/Auth/PasskeyBiometricAuth.vue"
+import OTPVerificationCard from "@/components/Auth/OTPVerificationCard.vue"
 
 import { useTOC } from '@/composables/useTOC'
 import { onMounted } from 'vue'
@@ -10,6 +12,8 @@ const { setItems } = useTOC()
 
 onMounted(() => {
   setItems([
+    { id: 'passkey', label: 'Passkey & Magic Link' },
+    { id: 'otp', label: '6-Digit OTP' },
     { id: 'simple', label: 'Simple Login' },
     { id: 'split', label: 'Split Screen' },
     { id: '2fa', label: 'Two-Factor (2FA)' },
@@ -25,6 +29,12 @@ onMounted(() => {
     </div>
 
     <div class="space-y-8">
+      <div id="passkey" class="scroll-mt-24">
+        <PasskeyBiometricAuth />
+      </div>
+      <div id="otp" class="scroll-mt-24">
+        <OTPVerificationCard />
+      </div>
       <div id="simple" class="scroll-mt-24">
         <SimpleLogin />
       </div>

@@ -38,7 +38,8 @@ const data = {
     url: '#',
     items: group.items.map(item => ({
       title: item.name,
-      url: item.href
+      url: item.href,
+      isNew: Boolean(item.isNew),
     }))
   }))
 }
@@ -60,7 +61,7 @@ const filteredNavMain = computed(() => {
   }).filter(group => group.items.length > 0 || group.title.toLowerCase().includes(query))
   
   // 2. Search in componentMap
-  const componentMatches: Record<string, { title: string, url: string }[]> = {}
+  const componentMatches: Record<string, { title: string, url: string, isNew: boolean }[]> = {}
   
   Object.entries(componentMap).forEach(([category, variants]) => {
       variants.forEach(variant => {
@@ -79,7 +80,8 @@ const filteredNavMain = computed(() => {
                
                componentMatches[groupTitle]!.push({
                   title: variant.label,
-                  url: `/view/${category}/${variant.id}`
+                  url: `/view/${category}/${variant.id}`,
+                  isNew: false
                })
           }
       })
@@ -121,20 +123,20 @@ const handleLinkClick = () => {
 </script>
 
 <template>
-  <Sidebar v-bind="props" class="bg-slate-950 border-r border-white/10 text-slate-100 font-sans">
-    <SidebarHeader class="px-6 py-5 border-b border-white/5 bg-slate-950 z-10">
+  <Sidebar v-bind="props" class="bg-sidebar border-r border-sidebar-border text-sidebar-foreground font-sans">
+    <SidebarHeader class="px-6 py-5 border-b border-sidebar-border bg-sidebar z-10">
       <div class="flex items-center gap-3 mb-6">
          <RouterLink to="/" class="flex items-center gap-3 group px-2" @click="handleLinkClick">
        
              <div class="flex flex-col">
-                <span class="font-bold text-lg text-white tracking-tight leading-none">Tailwind v4</span>
-                <span class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">UI Library</span>
+                <span class="font-bold text-lg text-sidebar-foreground tracking-tight leading-none">Tailwind v4</span>
+                <span class="text-[10px] uppercase tracking-widest text-muted-foreground font-bold">UI Library</span>
              </div>
          </RouterLink>
       </div>
       <SearchForm v-model="searchQuery" />
     </SidebarHeader>
-    <SidebarContent class="gap-1 px-3 py-3 bg-slate-950 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-slate-800 [&::-webkit-scrollbar-thumb]:rounded-full hover:[&::-webkit-scrollbar-thumb]:bg-slate-700">
+    <SidebarContent class="gap-1 px-3 py-3 bg-sidebar [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-sidebar-border [&::-webkit-scrollbar-thumb]:rounded-full hover:[&::-webkit-scrollbar-thumb]:bg-muted-foreground/40">
       <Collapsible
         v-for="item in filteredNavMain"
         :key="item.title"
@@ -145,11 +147,11 @@ const handleLinkClick = () => {
         <SidebarGroup>
           <SidebarGroupLabel
             as-child
-            class="group/label flex items-center justify-between text-[11px] font-bold text-slate-500 uppercase tracking-widest  px-3 cursor-pointer select-none hover:text-slate-400 transition-colors"
+            class="group/label flex items-center justify-between text-[11px] font-bold text-muted-foreground uppercase tracking-widest px-3 cursor-pointer select-none hover:text-sidebar-foreground transition-colors"
           >
             <CollapsibleTrigger class="flex items-center w-full">
               {{ item.title }}
-              <svg class="ml-auto w-3.5 h-3.5 transition-transform duration-300 group-data-[state=open]/collapsible:rotate-90 text-slate-600 group-hover/label:text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg class="ml-auto w-3.5 h-3.5 transition-transform duration-300 group-data-[state=open]/collapsible:rotate-90 text-muted-foreground/70 group-hover/label:text-sidebar-foreground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="m9 18 6-6-6-6"/>
               </svg>
             </CollapsibleTrigger>
@@ -163,18 +165,18 @@ const handleLinkClick = () => {
                     :is-active="route.path === childItem.url" 
                     class="
                       w-full rounded-md px-3 py-2 text-sm font-medium transition-all duration-200
-                      hover:bg-slate-900 hover:text-white hover:translate-x-1
-                      data-[active=true]:bg-indigo-600 data-[active=true]:text-white data-[active=true]:shadow-md data-[active=true]:shadow-indigo-900/20 data-[active=true]:translate-x-0
-                      text-slate-400
+                      hover:bg-sidebar-accent hover:text-sidebar-accent-foreground hover:translate-x-1
+                      data-[active=true]:bg-indigo-600 data-[active=true]:text-white data-[active=true]:hover:bg-indigo-600 data-[active=true]:hover:text-white data-[active=true]:shadow-md data-[active=true]:shadow-indigo-950/20 data-[active=true]:translate-x-0
+                      text-muted-foreground
                       group
                     "
                   >
                     <RouterLink :to="childItem.url" class="flex items-center !justify-between w-full" @click="handleLinkClick">
                       <span class="line-clamp-1 flex-1 flex items-center gap-1.5">
                         {{ childItem.title }}
-                        <span v-if="childItem.title === 'Animated & 3D'" class="rounded-full bg-emerald-500/20 px-1.5 py-0.5 text-[9px] font-bold text-emerald-400 leading-none">NEW</span>
+                        <span v-if="childItem.isNew" class="rounded-full bg-emerald-500/15 px-1.5 py-0.5 text-[9px] font-bold text-emerald-600 dark:text-emerald-400 group-data-[active=true]:bg-white/20 group-data-[active=true]:text-white leading-none">NEW</span>
                       </span>
-                      <span v-if="getComponentCount(childItem.url) > 0" class="shrink-0 ml-2 text-xs font-mono font-medium bg-slate-800 text-slate-400 py-0.5 px-2 rounded-full group-hover:bg-slate-700 group-hover:text-slate-200 group-data-[active=true]:bg-indigo-500/20 group-data-[active=true]:text-indigo-200 transition-colors">
+                      <span v-if="getComponentCount(childItem.url) > 0" class="shrink-0 ml-2 text-xs font-mono font-medium bg-muted border border-sidebar-border/60 text-muted-foreground py-0.5 px-2 rounded-full group-hover:bg-background/80 group-hover:text-sidebar-accent-foreground group-data-[active=true]:border-transparent group-data-[active=true]:bg-white/20 group-data-[active=true]:text-white transition-colors">
                         {{ getComponentCount(childItem.url) }}
                       </span>
                     </RouterLink>
@@ -187,11 +189,11 @@ const handleLinkClick = () => {
       </Collapsible>
       
       <div v-if="filteredNavMain.length === 0" class="px-6 py-8 text-center">
-         <div class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-slate-900 text-slate-500 mb-3">
+         <div class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-muted text-muted-foreground mb-3">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
          </div>
-         <p class="text-sm font-medium text-slate-400">No components found</p>
-         <p class="text-xs text-slate-600 mt-1">Try searching for something else.</p>
+         <p class="text-sm font-medium text-sidebar-foreground">No components found</p>
+         <p class="text-xs text-muted-foreground mt-1">Try searching for something else.</p>
       </div>
     </SidebarContent>
     <SidebarRail />
