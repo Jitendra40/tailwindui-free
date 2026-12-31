@@ -285,15 +285,56 @@ export function formatCodeForFramework(rawHtml, framework, componentTitle = 'Tai
   return String(rawHtml || '').trim()
 }
 
+/** Builds a compact, token-friendly (~150 tokens) AI specification prompt from markup. */
+export function buildCompactAiSpec(title, description, rawHtml, cliCommand = '') {
+  const markup = extractBodyMarkup(rawHtml)
+  const tagCounts = {
+    sections: (markup.match(/<(section|header|footer|nav|aside|form|table)\b/gi) || []).length,
+    buttons: (markup.match(/<(button|a)\b/gi) || []).length,
+    inputs: (markup.match(/<(input|textarea|select)\b/gi) || []).length,
+    svgs: (markup.match(/<svg\b/gi) || []).length,
+  }
+
+  const layoutHints = []
+  if (/\bgrid\b/.test(markup)) layoutHints.push('CSS Grid')
+  if (/\bflex\b/.test(markup)) layoutHints.push('Flexbox')
+  if (/\bdark:/.test(markup)) layoutHints.push('Light & Dark mode')
+  if (/\bperspective|\brotate[XY]|animate-tailui-|transition-/.test(markup)) layoutHints.push('motion/hover transitions')
+  if (/\bbackdrop-blur/.test(markup)) layoutHints.push('glassmorphism')
+
+  const textMatches = [...markup.matchAll(/<(h1|h2|h3|dt|button)\b[^>]*>([\s\S]*?)<\/\1>/gi)]
+    .map(m =>
+      m[2]
+        .replace(/<span[^>]*class=["'][^"']*sr-only[^"']*["'][^>]*>[\s\S]*?<\/span>/gi, ' ')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim(),
+    )
+    .filter(t => t.length > 1 && t.length <= 48)
+  const sampleHeadings = Array.from(new Set(textMatches)).slice(0, 4)
+
+  const lines = [
+    `Build a responsive Tailwind CSS v4 "${title || 'UI Component'}" component.`,
+    description ? `Purpose: ${description}` : null,
+    layoutHints.length ? `Patterns: ${layoutHints.join(', ')}.` : null,
+    `Elements: ${tagCounts.sections || 1} container(s), ${tagCounts.buttons} action(s), ${tagCounts.inputs} input(s), ${tagCounts.svgs} icon(s).`,
+    sampleHeadings.length ? `Key labels: ${sampleHeadings.map(s => `"${s}"`).join(', ')}.` : null,
+    cliCommand ? `Or install directly: ${cliCommand}` : null,
+    'Use semantic dark-mode support, accessible focus rings, and responsive breakpoints.',
+  ]
+
+  return lines.filter(Boolean).join('\n')
+}
+
 /** Builds a copyable AI prompt containing the Tailwind v4 component markup. */
 export function buildAiPrompt(title, description, rawHtml) {
   const cleanMarkup = extractBodyMarkup(rawHtml)
+    .replace(/\n{3,}/g, '\n\n')
+    .trim()
   return [
-    `Adapt this Tailwind CSS v4 component ("${title || 'UI Component'}") for my project:`,
+    `Adapt this Tailwind CSS v4 "${title || 'UI Component'}" for my app:`,
     description ? `Context: ${description}` : null,
-    'Requirements:',
-    '- Keep Tailwind CSS v4 classes, responsive breakpoints, and dark mode support',
-    '- Wire interactive state and props cleanly for my app',
+    'Keep Tailwind v4 classes, responsiveness, and dark mode; wire props/state cleanly.',
     '',
     '```html',
     cleanMarkup,
@@ -303,25 +344,320 @@ export function buildAiPrompt(title, description, rawHtml) {
     .join('\n')
 }
 
-/** Builds CSS variable overrides and optional dark fallback styles for the preview iframe. */
-export function buildPreviewThemeStyle(isDark, accentKey) {
-  const preset = ACCENT_PRESETS[accentKey] || ACCENT_PRESETS.indigo
-  const colorVars = Object.entries(preset.scale)
-    .map(([shade, hex]) => `  --color-indigo-${shade}: ${hex};`)
-    .join('\n')
+const COOL_BRAND_FAMILIES = [
+  'indigo',
+  'blue',
+  'violet',
+  'purple',
+  'fuchsia',
+  'pink',
+  'cyan',
+  'teal',
+  'sky',
+]
+const WARM_ACCENT_FAMILIES = ['emerald', 'green', 'amber', 'orange', 'lime']
+const STATUS_ONLY_FAMILIES = ['red', 'rose', 'yellow']
+const ALL_COLOR_FAMILIES = [
+  ...COOL_BRAND_FAMILIES,
+  ...WARM_ACCENT_FAMILIES,
+  ...STATUS_ONLY_FAMILIES,
+]
 
-  const rootVars = `
-:root, :host {
-${colorVars}
-  --primary: ${preset.scale[600]};
-  --ring: ${preset.scale[500]};
-}`
+const COLOR_UTILITY_RE = new RegExp(
+  `\\b(${ALL_COLOR_FAMILIES.join('|')})-(?:50|100|200|300|400|500|600|700|800|900|950)\\b`,
+  'g',
+)
+const PRIMARY_TOKEN_RE =
+  /\b(?:bg|text|border|ring|accent|outline|fill|stroke)-primary(?:\/[0-9]+)?\b/
+const ACCENT_HEX_RE =
+  /#(?:ff80b5|9089fc|7775d6|e935c1|ff4694|776fff|4f46e5|3730a3|06b6d4)(?![0-9a-f])|rgba\((?:79,\s*70,\s*229|59,\s*130,\s*246),/i
 
-  if (!isDark) {
-    return rootVars
+const DARK_SHIFT_SHADE_MAP = {
+  50: '100',
+  100: '200',
+  200: '300',
+  300: '400',
+  400: '500',
+  500: '600',
+  600: '700',
+  700: '800',
+  800: '900',
+  900: '950',
+  950: '950',
+}
+
+const LIGHT_SHIFT_SHADE_MAP = {
+  50: '50',
+  100: '100',
+  200: '200',
+  300: '200',
+  400: '300',
+  500: '400',
+  600: '500',
+  700: '600',
+  800: '800',
+  900: '900',
+  950: '950',
+}
+
+/** Analyzes which Tailwind color families and accent tokens appear in a component snippet. */
+export function analyzePreviewColors(rawHtml) {
+  const markup = extractBodyMarkup(rawHtml)
+  const counts = {}
+  for (const match of markup.matchAll(COLOR_UTILITY_RE)) {
+    const family = match[1]
+    counts[family] = (counts[family] || 0) + 1
   }
 
-  return `${rootVars}
+  const totalChromatic = Object.values(counts).reduce((sum, n) => sum + n, 0)
+  const coolCount = COOL_BRAND_FAMILIES.reduce((sum, fam) => sum + (counts[fam] || 0), 0)
+  const indigoCount = counts.indigo || 0
+  const nonIndigoCoolCount = coolCount - indigoCount
+  const usesPrimaryToken = PRIMARY_TOKEN_RE.test(markup)
+  const hasAccentHex = ACCENT_HEX_RE.test(markup)
+
+  // Start on "indigo" only when indigo (or --primary) is already the clear primary accent,
+  // preserving original blue/multi-color/monochrome palettes on initial load.
+  const isIndigoDefault =
+    (indigoCount > 0 && indigoCount >= nonIndigoCoolCount) ||
+    (totalChromatic === 0 && usesPrimaryToken)
+
+  return {
+    counts,
+    defaultAccent: isIndigoDefault ? 'indigo' : null,
+    usesPrimaryToken,
+    hasAccentHex,
+  }
+}
+
+function buildFamilyScaleVars(family, scale, shadeShift = 0) {
+  const map =
+    shadeShift > 0 ? DARK_SHIFT_SHADE_MAP : shadeShift < 0 ? LIGHT_SHIFT_SHADE_MAP : null
+  return Object.entries(scale)
+    .map(([shade, hex]) => {
+      const targetShade = map ? map[shade] || shade : shade
+      return `  --color-${family}-${shade}: ${scale[targetShade] || hex};`
+    })
+    .join('\n')
+}
+
+function resolveTargetFamilies(analysis, accentKey) {
+  const { counts, defaultAccent } = analysis
+  const present = Object.keys(counts)
+
+  if (present.length === 0) {
+    return []
+  }
+
+  // Keep initial load of indigo-primary components identical to original styling
+  if (defaultAccent === 'indigo' && accentKey === 'indigo') {
+    return [{ family: 'indigo', shift: 0 }]
+  }
+
+  const presentCool = COOL_BRAND_FAMILIES.filter(f => counts[f] > 0)
+  const presentWarm = WARM_ACCENT_FAMILIES.filter(f => counts[f] > 0)
+  const presentStatus = STATUS_ONLY_FAMILIES.filter(f => counts[f] > 0)
+
+  if (presentCool.length > 0) {
+    // Primary cool family keeps exact scale; companion families shift subtly so gradients retain depth
+    const primaryCool = counts.indigo
+      ? 'indigo'
+      : counts.blue
+        ? 'blue'
+        : [...presentCool].sort((a, b) => counts[b] - counts[a])[0]
+
+    const targets = []
+    let companionIdx = 0
+    const indigoDominatesSky =
+      (counts.indigo || 0) >= (counts.sky || 0) * 2 &&
+      (counts.emerald > 0 || counts.amber > 0)
+
+    for (const fam of presentCool) {
+      if (fam === primaryCool) {
+        targets.push({ family: fam, shift: 0 })
+        continue
+      }
+      if (fam === 'sky' && indigoDominatesSky) {
+        continue
+      }
+      targets.push({ family: fam, shift: companionIdx % 2 === 0 ? 1 : -1 })
+      companionIdx += 1
+    }
+
+    // Multi-color UI showcases without indigo (e.g. ToggleSwitch, FilledHighlightAccordion,
+    // AnimatedButtons, Badges/Base, EngagementActions) also theme their peer warm/rose showcase pills
+    if (!counts.indigo && (presentCool.length >= 2 || counts.orange > 0)) {
+      for (const fam of presentWarm) {
+        // Keep semantic "green" status pills intact next to blue links (e.g. TwoColumnList, SectionedList)
+        if (fam === 'green' && presentCool.length === 1 && !counts.orange) continue
+        targets.push({ family: fam, shift: companionIdx % 2 === 0 ? 1 : -1 })
+        companionIdx += 1
+      }
+      if (counts.rose > 0 && presentCool.length >= 2) {
+        targets.push({ family: 'rose', shift: companionIdx % 2 === 0 ? 1 : -1 })
+      }
+    } else if (presentCool.length >= 4 && (counts.indigo || 0) <= 2) {
+      // Multi-gradient showcases that include one indigo stop (e.g. GradientButtons)
+      for (const fam of presentWarm) {
+        targets.push({ family: fam, shift: companionIdx % 2 === 0 ? 1 : -1 })
+        companionIdx += 1
+      }
+    }
+
+    return targets
+  }
+
+  if (presentWarm.length > 0) {
+    // Warm-only components (e.g. EcommerceHeader emerald, Sales/HR green, ProductCards amber/emerald)
+    const sortedWarm = [...presentWarm].sort((a, b) => counts[b] - counts[a])
+    return sortedWarm.map((fam, idx) => ({
+      family: fam,
+      shift: idx === 0 ? 0 : idx % 2 === 1 ? 1 : -1,
+    }))
+  }
+
+  // Single status-color components (e.g. DestructiveModal red, GridReviews yellow)
+  const dominantStatus = [...presentStatus].sort((a, b) => counts[b] - counts[a])[0]
+  return dominantStatus ? [{ family: dominantStatus, shift: 0 }] : []
+}
+
+function buildAccentHexOverrides(scale) {
+  return `
+#app-content [class*="from-[#ff80b5]"],
+#app-content [class*="from-[#ff4694]"] {
+  --tw-gradient-from: ${scale[300]};
+}
+#app-content [class*="to-[#9089fc]"],
+#app-content [class*="to-[#776fff]"] {
+  --tw-gradient-to: ${scale[500]};
+}
+#app-content stop[stop-color="#7775D6" i] {
+  stop-color: ${scale[400]};
+}
+#app-content stop[stop-color="#E935C1" i] {
+  stop-color: ${scale[600]};
+}
+#app-content text[fill="#4F46E5" i] {
+  fill: ${scale[600]};
+}
+#app-content [class*="shadow-[0_4px_0_0_#3730a3]"] {
+  --tw-shadow-color: ${scale[800]};
+}
+#app-content [class*="shadow-[0_28px_60px_-15px_rgba(79,70,229,0.22)]"] {
+  --tw-shadow-color: color-mix(in oklab, ${scale[600]} 22%, transparent);
+}
+#app-content [class*="shadow-[0_0_10px_rgba(79,70,229,0.3)]"] {
+  --tw-shadow-color: color-mix(in oklab, ${scale[600]} 30%, transparent);
+}
+#app-content [class*="shadow-[0_0_0_4px_rgba(59,130,246,0.3)]"] {
+  --tw-shadow-color: color-mix(in oklab, ${scale[500]} 30%, transparent);
+}
+#app-content [class*="bg-[conic-gradient(from_90deg_at_50%_50%,var(--color-indigo-600)_0%,#06b6d4_50%,var(--color-indigo-600)_100%)]"] {
+  background-image: conic-gradient(from 90deg at 50% 50%, ${scale[600]} 0%, ${scale[300]} 50%, ${scale[600]} 100%);
+}
+#app-content [class*="bg-[conic-gradient(from_0deg,transparent_0deg,transparent_270deg,var(--color-indigo-500)_325deg,#06b6d4_360deg)]"] {
+  background-image: conic-gradient(from 0deg, transparent 0deg, transparent 270deg, ${scale[500]} 325deg, ${scale[300]} 360deg);
+}`
+}
+
+function buildNeutralComponentOverrides(scale, isDark) {
+  return `
+html #app-content a[class*="bg-gray-900"][class*="text-white"],
+html #app-content button[class*="bg-gray-900"][class*="text-white"],
+html #app-content a[class*="bg-slate-900"][class*="text-white"],
+html #app-content button[class*="bg-slate-900"][class*="text-white"],
+html #app-content a[class*="bg-black"][class*="text-white"],
+html #app-content button[class*="bg-black"][class*="text-white"] {
+  background-color: ${scale[600]} !important;
+  border-color: ${scale[600]} !important;
+  color: #ffffff !important;
+}
+html #app-content a[class*="bg-gray-900"][class*="text-white"]:hover,
+html #app-content button[class*="bg-gray-900"][class*="text-white"]:hover,
+html #app-content a[class*="bg-slate-900"][class*="text-white"]:hover,
+html #app-content button[class*="bg-slate-900"][class*="text-white"]:hover,
+html #app-content a[class*="bg-black"][class*="text-white"]:hover,
+html #app-content button[class*="bg-black"][class*="text-white"]:hover {
+  background-color: ${scale[500]} !important;
+}
+html #app-content > div[class*="bg-gray-900"][class*="justify-between"] {
+  background-color: ${scale[700]} !important;
+}
+html #app-content a[class*="rounded-full"][class*="bg-gray-50"],
+html #app-content [aria-current="page"] {
+  background-color: ${isDark ? `color-mix(in oklab, ${scale[500]} 18%, transparent)` : scale[50]} !important;
+  color: ${isDark ? scale[300] : scale[700]} !important;
+  border-color: ${isDark ? `color-mix(in oklab, ${scale[400]} 35%, transparent)` : scale[200]} !important;
+}
+html #app-content article div[class*="rounded-full"][class*="bg-gray-200"] {
+  background-color: ${isDark ? `color-mix(in oklab, ${scale[500]} 22%, transparent)` : scale[100]} !important;
+  color: ${isDark ? scale[300] : scale[700]} !important;
+}
+html #app-content ul[role="list"] li p:first-of-type {
+  color: ${isDark ? scale[400] : scale[600]} !important;
+}
+html #app-content dl dt,
+html #app-content details[open] > summary,
+html #app-content details[open] > summary svg,
+html #app-content button[class*="ring-gray-300"] svg,
+html #app-content nav[aria-label="Breadcrumb"] a:hover,
+html #app-content footer a:hover {
+  color: ${isDark ? scale[400] : scale[600]} !important;
+}
+html #app-content a[class*="ring-gray-300"],
+html #app-content button[class*="ring-gray-300"] {
+  --tw-ring-color: color-mix(in oklab, ${scale[500]} 45%, transparent) !important;
+  color: ${isDark ? scale[300] : scale[700]} !important;
+}
+html #app-content a[class*="ring-gray-300"]:hover,
+html #app-content button[class*="ring-gray-300"]:hover,
+html #app-content details[open] {
+  border-color: ${isDark ? scale[500] : scale[400]} !important;
+}
+html #app-content .border-t[class*="border-gray-300"] {
+  border-color: color-mix(in oklab, ${scale[500]} 40%, transparent) !important;
+}`
+}
+
+/** Builds CSS variable overrides and optional dark fallback styles for the preview iframe. */
+export function buildPreviewThemeStyle(isDark, accentKey, rawHtml = '') {
+  const blocks = []
+
+  if (accentKey && ACCENT_PRESETS[accentKey]) {
+    const preset = ACCENT_PRESETS[accentKey]
+    const analysis = rawHtml
+      ? analyzePreviewColors(rawHtml)
+      : { counts: { indigo: 1 }, defaultAccent: 'indigo', usesPrimaryToken: false, hasAccentHex: false }
+
+    const targets = rawHtml
+      ? resolveTargetFamilies(analysis, accentKey)
+      : [{ family: 'indigo', shift: 0 }]
+
+    const colorVars = targets
+      .map(({ family, shift }) => buildFamilyScaleVars(family, preset.scale, shift))
+      .join('\n')
+
+    blocks.push(`
+:root, :host, html.dark {
+${colorVars ? `${colorVars}\n` : ''}  --primary: ${preset.scale[600]};
+  --primary-foreground: #ffffff;
+  --ring: ${preset.scale[500]};
+}`)
+
+    const isInitialIndigo = analysis.defaultAccent === 'indigo' && accentKey === 'indigo'
+    if (!isInitialIndigo) {
+      if (analysis.hasAccentHex) {
+        blocks.push(buildAccentHexOverrides(preset.scale))
+      }
+      const hasChromatic = Object.keys(analysis.counts).length > 0
+      if (!hasChromatic && !analysis.usesPrimaryToken) {
+        blocks.push(buildNeutralComponentOverrides(preset.scale, isDark))
+      }
+    }
+  }
+
+  if (isDark) {
+    blocks.push(`
 html.dark {
   color-scheme: dark;
 }
@@ -358,5 +694,8 @@ html.dark [data-tailui-fallback="true"] .border-gray-200,
 html.dark [data-tailui-fallback="true"] .border-gray-300,
 html.dark [data-tailui-fallback="true"] .border-slate-200 {
   border-color: #3f3f46 !important;
-}`
+}`)
+  }
+
+  return blocks.join('\n')
 }

@@ -61,11 +61,11 @@ const htmlBlock = `
       </div>
     </div>
     <div class="mt-10 flex flex-wrap items-center gap-3 text-xs text-gray-500">
-      <span>&copy; 2025 Dummy Logo.</span>
-      <span class="text-gray-300">â€¢</span>
+      <span>&copy; 2026 Acme Cloud Inc.</span>
+      <span class="text-gray-300">&bull;</span>
       <a href="javascript:void(0)" class="hover:text-indigo-600">Privacy</a>
       <a href="javascript:void(0)" class="hover:text-indigo-600">Terms</a>
-      <a href="javascript:void(0)" class="hover:text-indigo-600">EU Compliance</a>
+      <a href="javascript:void(0)" class="hover:text-indigo-600">SOC 2 &amp; GDPR</a>
     </div>
   </div>
 </footer>

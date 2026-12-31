@@ -4,6 +4,7 @@ import ThreeTiers from "@/components/Pricing/ThreeTiers.vue"
 import SplitWithImage from "@/components/Pricing/SplitWithImage.vue"
 import FourTiers from "@/components/Pricing/FourTiers.vue"
 import ComparisonTable from "@/components/Pricing/ComparisonTable.vue"
+import InteractiveTogglePricing from "@/components/Pricing/InteractiveTogglePricing.vue"
 
 import { useTOC } from '@/composables/useTOC'
 import { onMounted } from 'vue'
@@ -12,6 +13,7 @@ const { setItems } = useTOC()
 
 onMounted(() => {
   setItems([
+    { id: 'interactive-toggle', label: 'Interactive Billing Toggle' },
     { id: 'single-price', label: 'Single Price' },
     { id: 'three-tiers', label: 'Three Tiers' },
     { id: 'split-with-image', label: 'Split With Image' },
@@ -29,6 +31,9 @@ onMounted(() => {
     </div>
 
     <div class="grid gap-10">
+      <div id="interactive-toggle" class="scroll-mt-24">
+        <InteractiveTogglePricing />
+      </div>
       <div id="single-price" class="scroll-mt-24">
         <SinglePriceSimple />
       </div>

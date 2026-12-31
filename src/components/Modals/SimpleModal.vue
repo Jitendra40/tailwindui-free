@@ -16,7 +16,7 @@ const htmlBlock = `
           <div class="mt-3 text-center sm:mt-5">
             <h3 class="text-base font-semibold leading-6 text-gray-900" id="modal-title">Payment successful</h3>
             <div class="mt-2">
-              <p class="text-sm text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur amet labore.</p>
+              <p class="text-sm text-gray-500">Your invoice has been settled and a confirmation receipt has been sent to your team email.</p>
             </div>
           </div>
         </div>

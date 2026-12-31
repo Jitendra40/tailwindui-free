@@ -2,6 +2,11 @@ import { createWebHistory, createRouter } from 'vue-router'
 
 const Home = () => import('@/pages/Home.vue')
 const Animated3D = () => import('@/pages/Animated3D.vue')
+const AIChatUI = () => import('@/pages/AIChatUI.vue')
+const Tabs = () => import('@/pages/Tabs.vue')
+const CommandPalettes = () => import('@/pages/CommandPalettes.vue')
+const Toasts = () => import('@/pages/Toasts.vue')
+const Skeletons = () => import('@/pages/Skeletons.vue')
 const Badges = () => import('@/pages/Badges.vue')
 const Accordion = () => import('@/pages/Accordion.vue')
 const Breadcrumbs = () => import('@/pages/Breadcrumbs.vue')
@@ -69,7 +74,52 @@ const routes = [
     meta: {
       layout: 'Default',
       title: 'Animated & 3D',
-      description: 'Free Tailwind CSS v4 animated & 3D tilt UI components: perspective cards, bento grids, border beams, marquees, and glass docks.',
+      description: 'Free Tailwind CSS v4 animated & 3D tilt UI components: perspective cards, stacked layers, isometric dashboards, bento grids, and border beams.',
+    }
+  },
+  {
+    path: '/ai-chat-ui',
+    component: AIChatUI,
+    meta: {
+      layout: 'Default',
+      title: 'AI Chat UI',
+      description: 'Free Tailwind CSS v4 Gemini & Claude style AI components: prompt composers, thinking traces, artifacts, model pickers, tool approvals, and 3D spatial AI panels.',
+    }
+  },
+  {
+    path: '/tabs',
+    component: Tabs,
+    meta: {
+      layout: 'Default',
+      title: 'Tabs',
+      description: 'Free Tailwind CSS v4 pure-CSS working tabs and segmented controls using :has() selectors with zero JavaScript.',
+    }
+  },
+  {
+    path: '/command-palettes',
+    component: CommandPalettes,
+    meta: {
+      layout: 'Default',
+      title: 'Command Palettes',
+      description: 'Free Tailwind CSS v4 Raycast & Linear style ⌘K command palettes with dark mode and keyboard shortcut badges.',
+    }
+  },
+  {
+    path: '/toasts',
+    component: Toasts,
+    meta: {
+      layout: 'Default',
+      title: 'Toasts & Notifications',
+      description: 'Free Tailwind CSS v4 stacked notification toasts with progress bars, retry actions, and pure-CSS dismiss toggles.',
+    }
+  },
+  {
+    path: '/skeletons',
+    component: Skeletons,
+    meta: {
+      layout: 'Default',
+      title: 'Skeletons & Loaders',
+      description: 'Free Tailwind CSS v4 AI streaming and SaaS dashboard skeleton loaders with light and dark mode.',
     }
   },
   { path: '/empty-states', component: EmptyStates, meta: { layout: 'Default' } },

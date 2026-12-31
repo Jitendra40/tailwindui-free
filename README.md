@@ -24,7 +24,11 @@ A clean, open-source library of **290+ Tailwind CSS v4 UI components**—ready t
     ```
 - **Live Dark Mode & CSS Variable Theme Switcher:** Toggle preview Light/Dark mode and test Tailwind v4 accent colors (`Indigo`, `Violet`, `Sky`, `Emerald`, `Rose`, `Amber`) before copying.
 - **Animated & 3D UI Blocks:** Lightweight CSS 3D perspective tilt cards, bento grids, border beams, marquees, and glass docks with `prefers-reduced-motion` support.
-- **AI-Friendly Prompts:** One-click **AI Prompt** copy for ChatGPT, Cursor, and Copilot workflows.
+- **AI-Friendly Prompts & `llms.txt`:**
+  - **AI Spec (~150 tokens):** Token-friendly architectural prompt + `shadcn CLI` link for Cursor, ChatGPT, and Claude.
+  - **AI + Code:** Full prompt with cleaned component markup.
+  - **`llms.txt` Discovery:** Point AI tools to [https://tailui.in/llms.txt](https://tailui.in/llms.txt) to browse and pull any component.
+- **Cmd+K Quick Search:** Jump directly to any component category or full-page template.
 - **Responsive Viewport Tester:** Test `Mobile`, `Small`, `Medium`, `Large`, and `Full Width` previews side-by-side.
 
 ---

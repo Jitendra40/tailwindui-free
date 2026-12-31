@@ -1,8 +1,21 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { navigationData, getComponentCount } from '@/lib/navigation'
 import { siteConfig } from '@/lib/siteConfig'
-import { Briefcase, Check, ChevronRight, Heart, Sparkles } from 'lucide-vue-next'
+import { Bot, Briefcase, Check, ChevronRight, Heart, Sparkles, Terminal } from 'lucide-vue-next'
+
+const copiedLlms = ref(false)
+const copyLlmsUrl = async () => {
+  try {
+    await navigator.clipboard.writeText(`${siteConfig.url}/llms.txt`)
+    copiedLlms.value = true
+    setTimeout(() => {
+      copiedLlms.value = false
+    }, 1400)
+  } catch (error) {
+    console.error('Copy failed', error)
+  }
+}
 
 const categories = computed(() => {
   return navigationData
@@ -41,7 +54,7 @@ const totalVariants = computed(() =>
         </h1>
 
         <p class="mx-auto max-w-3xl text-sm text-gray-400 leading-relaxed">
-          Copy-paste HTML, Vue 3, and React JSX UI blocks—or install directly via the shadcn CLI without cloning the repository. Includes live Dark Mode, CSS variable theming, 3D tilt &amp; animated sections, and AI-ready prompts for Cursor, ChatGPT, and Copilot.
+          Copy-paste HTML, Vue 3, and React JSX UI blocks—or install directly via the shadcn CLI without cloning the repository. Built for AI workflows with compact <strong class="text-white">AI Spec (~150 tokens)</strong> prompts, <code class="text-indigo-300">llms.txt</code> discovery, live Dark Mode, and lightweight 3D blocks.
         </p>
 
         <div class="flex flex-wrap justify-center gap-x-8 gap-y-3 pt-1">
@@ -72,6 +85,19 @@ const totalVariants = computed(() =>
             <Sparkles class="h-3.5 w-3.5" />
             Explore Animated &amp; 3D Blocks
           </RouterLink>
+          <RouterLink
+            to="/ai-chat-ui"
+            class="inline-flex items-center gap-2 rounded-lg border border-indigo-400/30 bg-indigo-500/15 px-4 py-2 text-xs font-semibold text-indigo-200 hover:bg-indigo-500/25 transition-colors">
+            <Bot class="h-3.5 w-3.5 text-indigo-300" />
+            Explore AI Chat UI
+          </RouterLink>
+          <button
+            type="button"
+            @click="copyLlmsUrl"
+            class="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white hover:bg-white/10 transition-colors">
+            <Terminal class="h-3.5 w-3.5 text-emerald-400" />
+            {{ copiedLlms ? 'Copied llms.txt URL' : 'Copy llms.txt for AI' }}
+          </button>
           <a
             :href="siteConfig.hireMeUrl"
             class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white hover:bg-white/10 transition-colors">

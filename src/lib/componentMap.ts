@@ -5,6 +5,8 @@ export const componentMap: Record<string, { id: string; label: string; component
         { id: 'simple-login', label: 'Simple Login', component: defineAsyncComponent(() => import('@/components/Auth/SimpleLogin.vue')) },
         { id: 'split-screen-login', label: 'Split Screen', component: defineAsyncComponent(() => import('@/components/Auth/SplitScreenLogin.vue')) },
         { id: 'two-factor', label: 'Two Factor', component: defineAsyncComponent(() => import('@/components/Auth/TwoFactor.vue')) },
+        { id: 'passkey-biometric', label: 'Passkey & Magic Link', component: defineAsyncComponent(() => import('@/components/Auth/PasskeyBiometricAuth.vue')) },
+        { id: 'otp-verification', label: '6-Digit OTP', component: defineAsyncComponent(() => import('@/components/Auth/OTPVerificationCard.vue')) },
     ],
     'pages': [
         // Landing Pages

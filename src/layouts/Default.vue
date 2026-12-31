@@ -6,6 +6,7 @@ export const description = "A sidebar with collapsible sections."
 <script setup lang="ts">
 import AppSidebar from "@/components/Sidebar.vue"
 import RightSidebar from "@/components/RightSidebar.vue"
+import CommandPalette from "@/components/CommandPalette.vue"
 import { computed, watch } from "vue"
 import { Briefcase, Heart, Moon, Sparkles, Star, Sun } from "lucide-vue-next"
 import { useTOC } from '@/composables/useTOC'
@@ -72,6 +73,7 @@ watch(() => route.path, () => {
           </BreadcrumbList>
         </Breadcrumb>
         <div class="ml-auto flex items-center gap-2">
+          <CommandPalette />
           <RouterLink to="/animated-3d" class="hidden lg:flex">
             <span class="inline-flex items-center gap-1.5 rounded-lg bg-card px-3 py-1.5 text-xs font-semibold text-foreground ring-1 ring-border shadow-xs hover:bg-muted transition-colors">
               <Sparkles class="h-3.5 w-3.5 text-violet-500" />

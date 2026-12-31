@@ -28,7 +28,7 @@ const clearSearch = () => {
         </Label>
         
         <!-- Search Icon -->
-        <div class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-indigo-400 transition-colors z-10">
+        <div class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground group-focus-within:text-indigo-500 transition-colors z-10">
             <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="8"/>
               <path d="m21 21-4.3-4.3"/>
@@ -40,7 +40,7 @@ const clearSearch = () => {
           :model-value="modelValue"
           @update:model-value="emit('update:modelValue', $event)"
           placeholder="Search..."
-          class="peer pl-9 pr-9 h-9 bg-slate-900/50 border-input border-slate-800 text-slate-200 placeholder:text-slate-600 focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/50 rounded-md w-full transition-all text-xs font-medium shadow-sm hover:border-slate-700"
+          class="peer pl-9 pr-9 h-9 bg-background/80 border-sidebar-border text-sidebar-foreground placeholder:text-muted-foreground focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/50 rounded-md w-full transition-all text-xs font-medium shadow-sm hover:border-muted-foreground/40"
         />
         
         <!-- Clear Button -->
@@ -48,7 +48,7 @@ const clearSearch = () => {
            v-if="modelValue"
            type="button"
            @click="clearSearch"
-           class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-500 hover:text-white transition-colors focus:outline-none p-0.5 rounded-full hover:bg-slate-800"
+           class="absolute right-2.5 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-sidebar-foreground transition-colors focus:outline-none p-0.5 rounded-full hover:bg-sidebar-accent"
            aria-label="Clear search"
          >
            <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

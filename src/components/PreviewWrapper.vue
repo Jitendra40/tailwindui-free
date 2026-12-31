@@ -12,7 +12,7 @@ import {
     extractBodyMarkup,
 } from "@/lib/codeTransform.mjs"
 import { siteConfig } from "@/lib/siteConfig"
-import { Check, Copy, Moon, Sparkles, Sun, Terminal } from "lucide-vue-next"
+import { Check, Code2, Copy, Moon, Sparkles, Sun, Terminal } from "lucide-vue-next"
 import Prism from "prismjs"
 import "prismjs/components/prism-markup"
 import "prismjs/components/prism-javascript"
@@ -47,9 +47,11 @@ const {
     setPreview,
     setCode,
     togglePreviewDark,
+    toggleAccent,
     copyText,
     copyMarkup,
     copyAiPrompt,
+    copyCompactSpec,
 } = usePreviewControls(props.htmlBlock, props.defaultViewport, props.title || "", props.description || "")
 
 const highlightedCode = ref("")
@@ -107,7 +109,7 @@ const usesFallbackDark = computed(() => {
 
 const iframeSrcDoc = computed(() => {
     const bodyMarkup = extractBodyMarkup(props.htmlBlock)
-    const themeCss = buildPreviewThemeStyle(previewDark.value, activeAccent.value)
+    const themeCss = buildPreviewThemeStyle(previewDark.value, activeAccent.value, props.htmlBlock)
     const script = !props.fullScreen
         ? `
             <script>
@@ -207,8 +209,9 @@ const iframeSrcDoc = computed(() => {
                         :key="key"
                         type="button"
                         :aria-label="`Use ${ACCENT_PRESETS[key].label} accent`"
+                        :aria-pressed="activeAccent === key"
                         :title="ACCENT_PRESETS[key].label"
-                        @click="activeAccent = key"
+                        @click="toggleAccent(key)"
                         class="h-3.5 w-3.5 cursor-pointer rounded-full transition-transform hover:scale-110 focus:outline-none"
                         :class="activeAccent === key ? 'ring-2 ring-foreground ring-offset-1 ring-offset-background scale-110' : 'opacity-75 hover:opacity-100'"
                         :style="{ backgroundColor: ACCENT_PRESETS[key].swatch }" />
@@ -261,16 +264,31 @@ const iframeSrcDoc = computed(() => {
 
                 <button
                     type="button"
-                    title="Copy prompt for ChatGPT, Cursor, or Copilot"
+                    title="Copy compact ~150-token AI spec prompt (token-friendly)"
+                    class="cursor-pointer rounded-md px-2.5 py-1.5 transition-all border border-border bg-background/80 text-muted-foreground hover:text-foreground hover:bg-muted outline-none"
+                    @click="copyCompactSpec(cliCommand)">
+                    <span v-if="copiedState === 'spec'" class="text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
+                        <Check class="w-3.5 h-3.5" />
+                        Spec Copied
+                    </span>
+                    <span v-else class="flex items-center gap-1">
+                        <Sparkles class="w-3.5 h-3.5 text-violet-500" />
+                        <span class="hidden md:inline">AI Spec</span>
+                    </span>
+                </button>
+
+                <button
+                    type="button"
+                    title="Copy full code + AI adaptation prompt"
                     class="cursor-pointer rounded-md px-2.5 py-1.5 transition-all border border-border bg-background/80 text-muted-foreground hover:text-foreground hover:bg-muted outline-none"
                     @click="copyAiPrompt">
                     <span v-if="copiedState === 'ai'" class="text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                         <Check class="w-3.5 h-3.5" />
-                        AI Copied
+                        AI+Code Copied
                     </span>
                     <span v-else class="flex items-center gap-1">
-                        <Sparkles class="w-3.5 h-3.5 text-violet-500" />
-                        <span class="hidden md:inline">AI Prompt</span>
+                        <Code2 class="w-3.5 h-3.5 text-indigo-500" />
+                        <span class="hidden xl:inline">AI + Code</span>
                     </span>
                 </button>
             </div>

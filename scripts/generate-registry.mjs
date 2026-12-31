@@ -15,9 +15,11 @@ const outputDir = path.join(rootDir, 'public', 'r')
 const reactOutputDir = path.join(outputDir, 'react')
 const routerPath = path.join(rootDir, 'src', 'router', 'index.ts')
 const sitemapPath = path.join(rootDir, 'public', 'sitemap.xml')
+const llmsPath = path.join(rootDir, 'public', 'llms.txt')
 const siteBaseUrl = 'https://tailui.in'
 
 const IGNORED_FILES = new Set([
+  'CommandPalette.vue',
   'PreviewWrapper.vue',
   'RightSidebar.vue',
   'SearchForm.vue',
@@ -129,6 +131,44 @@ function generateSitemap() {
   return allPaths.length
 }
 
+/** Builds public/llms.txt index for AI coding assistants (Cursor, ChatGPT, Claude). */
+function generateLlmsTxt(registryItems) {
+  const grouped = new Map()
+  for (const item of registryItems) {
+    if (!grouped.has(item.category)) grouped.set(item.category, [])
+    grouped.get(item.category).push(item)
+  }
+
+  const lines = [
+    '# Tailwind UI Components (tailui.in)',
+    '',
+    '> Free open-source Tailwind CSS v4 component library for HTML, Vue 3, and React JSX.',
+    '> Copy code, copy compact AI specs, or install directly via shadcn CLI.',
+    '',
+    '## Quick Links for AI Assistants',
+    `- Registry Index (JSON): ${siteBaseUrl}/r/registry.json`,
+    `- Vue Component Schema: npx shadcn-vue@latest add ${siteBaseUrl}/r/<slug>.json`,
+    `- React Component Schema: npx shadcn@latest add ${siteBaseUrl}/r/react/<slug>.json`,
+    `- Sitemap: ${siteBaseUrl}/sitemap.xml`,
+    `- Repository: https://github.com/Jitendra40/tailwindui-free`,
+    '',
+    '## Component Catalog',
+    '',
+  ]
+
+  for (const [category, items] of [...grouped.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    lines.push(`### ${category} (${items.length})`)
+    for (const item of items) {
+      lines.push(
+        `- ${item.title} (\`${item.name}\`): ${item.description} | Vue: ${item.vueUrl} | React: ${item.reactUrl}`,
+      )
+    }
+    lines.push('')
+  }
+
+  fs.writeFileSync(llmsPath, lines.join('\n'))
+}
+
 function main() {
   fs.rmSync(outputDir, { recursive: true, force: true })
   fs.mkdirSync(reactOutputDir, { recursive: true })
@@ -206,7 +246,8 @@ function main() {
   fs.writeFileSync(path.join(outputDir, 'registry.json'), JSON.stringify(registryCatalog, null, 2))
 
   const sitemapCount = generateSitemap()
-  console.log(`Generated ${registryItems.length} registry items (Vue + React) and ${sitemapCount} sitemap URLs.`)
+  generateLlmsTxt(registryItems)
+  console.log(`Generated ${registryItems.length} registry items (Vue + React), llms.txt, and ${sitemapCount} sitemap URLs.`)
 }
 
 main()
